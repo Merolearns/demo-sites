@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're booked — here's what happens next — Merolearns Studio</title>
+<meta name="description" content="Your 15-minute call is booked. Here's what happens next: we walk through your demo website together, you get the exact price for your business, and you decide yes or no — no pressure either way.">
+<meta property="og:title" content="You're booked — here's what happens next — Merolearns Studio">
+<meta property="og:description" content="Your 15-minute call is booked. We walk through your demo together, you get the exact price, and you decide yes or no. Open your demo before the call if you can — it takes two minutes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Merolearns Studio">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B45309'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23FFF9F0' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#FFF9F0; --card:#FFFFFF; --ink:#1C1917; --muted:#57534E;
+    --line:#E7DDCF; --accent:#B45309; --accent-soft:#FEF3C7; --accent-ink:#451A03;
+    --green:#166534; --green-soft:#DCFCE7; --dark:#1C1917;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  header.top{padding:18px 0 0}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:1.05rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;
+    display:inline-flex;align-items:center;gap:.3em;min-height:44px;padding:0 2px}
+  .brand span{color:var(--accent)}
+  nav.topnav{display:flex;flex-wrap:wrap;align-items:center}
+  nav.topnav a{color:var(--muted);text-decoration:none;font-size:.95rem;margin-left:14px;
+    display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+  nav.topnav a:hover{color:var(--ink);text-decoration:underline}
+  a:focus-visible, summary:focus-visible, video:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  .hero{padding:30px 0 6px;text-align:center}
+  .eyebrow{display:inline-block;background:var(--green-soft);color:var(--green);
+    font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;
+    padding:6px 14px;border-radius:999px;margin:0 0 14px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.9rem,4.6vw,2.8rem);
+    line-height:1.14;letter-spacing:-.02em;margin:0 0 12px}
+  .hero p.lede{max-width:620px;margin:0 auto;color:var(--muted);font-size:1.1rem}
+  .hero p.lede strong{color:var(--ink)}
+
+  section{padding:28px 0 4px}
+  h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.45rem,3vw,1.9rem);
+    letter-spacing:-.01em;margin:0 0 6px;text-align:center}
+  .sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 20px}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:22px 20px;text-align:center}
+  .step .num{display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--dark);
+    color:#fff;font-weight:800;font-size:1.25rem;align-items:center;justify-content:center;margin-bottom:10px}
+  .step h3{margin:0 0 6px;font-size:1.1rem}
+  .step p{margin:0;color:var(--muted);font-size:.98rem}
+  .step p strong{color:var(--ink)}
+
+  .panel{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:26px 26px}
+  .panel h3{margin-top:0;font-size:1.25rem}
+  .panel p{color:var(--muted);margin:0 0 10px}
+  .panel p strong{color:var(--ink)}
+  .panel p:last-child{margin-bottom:0}
+  .panel ul{margin:0;padding-left:20px}
+  .panel li{margin:7px 0;color:var(--muted)}
+  .panel li strong{color:var(--ink)}
+  .demo-panel{border-color:var(--accent);background:#FFFBEB}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .care-price{font-family:Georgia,serif;font-size:2rem;font-weight:700;color:var(--ink)}
+  .care-price small{font-size:1rem;font-family:system-ui,sans-serif;font-weight:400;color:var(--muted)}
+  .pill{display:inline-block;background:var(--green-soft);color:var(--green);font-weight:700;
+    font-size:.85rem;padding:4px 12px;border-radius:999px;margin-bottom:8px}
+
+  /* VSL slot — styled so the page looks complete before vsl.mp4 is produced */
+  .vsl-slot{background:var(--dark);border-radius:16px;overflow:hidden;
+    border:1.5px solid var(--dark);box-shadow:0 8px 28px rgba(28,25,23,.18)}
+  .vsl-slot video{display:block;width:100%;aspect-ratio:16/9;background:#292524;object-fit:cover}
+  .vsl-caption{background:var(--dark);color:#F5F0E8;text-align:center;
+    padding:14px 18px 16px;font-size:1rem}
+  .vsl-caption strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:2px}
+  .vsl-caption span{color:#D6CFC2;font-size:.94rem}
+
+  .faq{max-width:720px;margin:0 auto}
+  details{background:var(--card);border:1.5px solid var(--line);border-radius:12px;
+    padding:14px 18px;margin:10px 0}
+  details summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center;
+    justify-content:space-between;gap:12px;list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"▾";color:var(--accent);font-size:1.1rem;line-height:1;
+    flex:0 0 auto;transition:transform .15s ease}
+  details[open] summary::after{transform:rotate(180deg)}
+  details p{margin:8px 0 2px;color:var(--muted)}
+  details p strong{color:var(--ink)}
+
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:1.05rem;
+    text-decoration:none;padding:13px 28px;border-radius:12px;box-shadow:0 2px 10px rgba(180,83,9,.28);
+    min-height:52px}
+  .btn:hover{background:#92400E}
+  .btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:none;font-weight:600}
+  .btn.ghost:hover{border-color:var(--accent)}
+  .final-cta{text-align:center;padding:22px 0 4px}
+  .final-cta p{color:var(--muted);max-width:560px;margin:0 auto 16px}
+  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .fine{font-size:.88rem;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);margin-top:38px;padding:24px 0 38px;
+    color:var(--muted);font-size:.92rem;text-align:center}
+  footer p{margin:6px 0}
+  footer a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+
+  @media (max-width:860px){
+    .steps{grid-template-columns:1fr}
+    .two-col{grid-template-columns:1fr}
+    .hero{padding-top:24px}
+    nav.topnav a{margin-left:12px}
+    .panel{padding:22px 20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../how-it-works/">Merolearns <span>Studio</span></a>
+    <nav class="topnav" aria-label="Page">
+      <a href="#next">What happens next</a>
+      <a href="#demo">Your demo</a>
+      <a href="#answers">Straight answers</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <p class="eyebrow">✓ Call booked</p>
+      <h1>You're booked — here's what happens next.</h1>
+      <p class="lede">Your call is <strong>15 minutes</strong>. We walk through <strong>your demo together</strong>,
+        you get the exact price for your business, and at the end <strong>you decide yes or no</strong> —
+        no pressure either way. This page covers everything worth knowing before we talk.</p>
+    </div>
+
+    <section id="next" aria-label="What happens next">
+      <h2>What happens next</h2>
+      <p class="sub">Three simple steps. Nothing to prepare beyond a quick look at your demo, if you can.</p>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>Open your demo</h3>
+          <p>We built a demo website for <strong>your business</strong> — the link is in the messages
+            we sent you. Open it on your phone before the call if you can. It takes two minutes.</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>15-minute call</h3>
+          <p>We walk through the demo together, talk about what <strong>one new customer is worth to you</strong>,
+            and agree the exact price. If it is a yes, the deposit is <strong>40–50% on the call</strong>.</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>You decide</h3>
+          <p>At the end of the call you will have everything you need to decide.
+            <strong>A clear yes or no is all we ask</strong> — either answer is fine.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Video: what to expect">
+      <h2>Watch this first, if you like</h2>
+      <p class="sub">A short video on what the call covers, so there are no surprises.</p>
+      <div class="vsl-slot">
+        <!-- VSL SLOT: replace vsl.mp4 with the produced video file (same folder). Page is designed to look complete until then. -->
+        <video controls preload="metadata" src="vsl.mp4" aria-label="3-minute video: what to expect on your call">
+          Your browser cannot play this video. The call itself covers everything in it — 15 minutes, your demo on screen, the exact price, and your decision at the end.
+        </video>
+        <p class="vsl-caption"><strong>3-minute video: what to expect</strong>
+          <span>What the call covers, what it costs, and how the decision works.</span></p>
+      </div>
+    </section>
+
+    <section id="demo" aria-label="Your demo">
+      <h2>Your demo</h2>
+      <p class="sub">The fastest way to get value from the call is to have seen your demo first.</p>
+      <div class="panel demo-panel">
+        <h3>We built a demo website for your business</h3>
+        <p><strong>The link is in the messages we sent you.</strong> Open it before the call if you can — it takes two minutes.
+          Look at it the way a customer would: on your phone, checking whether the services, photos, and
+          prices look like your business, and whether reaching you is easy.</p>
+        <p>On the call we will go through it together, so note anything you would change — a photo,
+          a price, a service you want added. Changes like that are normal, and we would rather hear them on the call.</p>
+        <p>The demo is a concept built to show you what your site could look like. Nothing is live or
+          public in your name until you say yes and approve the real site.</p>
+      </div>
+    </section>
+
+    <section aria-label="What the call covers">
+      <h2>What the call covers</h2>
+      <p class="sub">Fifteen minutes, four things — in this order.</p>
+      <div class="panel">
+        <ul>
+          <li><strong>See the demo as your customers would.</strong> We open your demo together and walk through it — services, photos, reviews, and how a customer reaches you.</li>
+          <li><strong>What one new customer is worth to you.</strong> Your numbers, not ours. This is how we both judge whether a website pays for itself in your trade.</li>
+          <li><strong>The exact price for your business.</strong> Websites are $1,000–$3,000 depending on what you need; on the call you get one exact number for your business, and what it includes.</li>
+          <li><strong>Next steps if it's a yes.</strong> Deposit 40–50% on the call, your approval of the final site, then live in 7 days once you approve it. The balance is due only after a test lead lands on your phone.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="answers" aria-label="Straight answers">
+      <h2>Straight answers</h2>
+      <p class="sub">The questions most owners ask, answered plainly before the call.</p>
+      <div class="faq">
+        <details open>
+          <summary>What does it cost?</summary>
+          <p>Websites are <strong>$1,000–$3,000</strong>, one-off, depending on what your business needs —
+            a single-page site sits at the low end, extra service pages and a tuned booking flow at the high end.
+            For most trades, <strong>one extra booked job a month covers it</strong> — but we will do your exact
+            numbers on the call, using what one new customer is worth to you, rather than asking you to take that on faith.
+            If you say yes, the deposit is 40–50% on the call, and the balance is due only after a test lead lands on your phone.</p>
+        </details>
+        <details>
+          <summary>Do I have to decide on the call?</summary>
+          <p>You will have everything you need to decide by the end of the call: your demo in front of you,
+            your exact price, and what happens next. <strong>A clear yes or no is all we ask.</strong>
+            If it is a no, that is a fine answer — the demo simply stays a concept and nothing is owed.</p>
+        </details>
+        <details>
+          <summary>What if I already have Facebook?</summary>
+          <p><strong>Keep it.</strong> A website does not replace your Facebook or Instagram — it catches the people
+            who search Google, who often never see social pages. The two work together: we link them,
+            and the site is the one place you own outright, with your domain in your name.</p>
+        </details>
+        <details>
+          <summary>How fast?</summary>
+          <p><strong>Live in 7 days once you approve it.</strong> The demo already exists, so the work after a yes
+            is making it yours — your domain, your final photos and prices, and the enquiry forms tested
+            so a real test lead lands on your phone before the balance is due.</p>
+        </details>
+        <details>
+          <summary>What does the care plan cover?</summary>
+          <p>The care plan is <strong>$79/month, first month free, cancel any time</strong>. It keeps the site
+            watched, backed up, and tested every month — including the form that brings you enquiries —
+            and sends you a one-page monthly report of what came in. It is optional and month to month;
+            you own the site either way. Full details are on the <a href="../how-it-works/#care">how-it-works page</a>.</p>
+        </details>
+        <details>
+          <summary>What if I need to move the call?</summary>
+          <p>No problem — use the reschedule link in your booking confirmation, or reply to the message
+            we sent you and we will find a new time.</p>
+        </details>
+      </div>
+    </section>
+
+    <section aria-label="Care plan summary">
+      <div class="two-col">
+        <div class="panel">
+          <span class="pill">Month to month — cancel any time</span>
+          <p><span class="care-price">$79 <small>/ month</small></span><br>
+          <strong>First month free.</strong> The care plan keeps your site monitored, backed up, and tested,
+          with a monthly report of the enquiries that came in.</p>
+        </div>
+        <div class="panel">
+          <h3>One thing to do before the call</h3>
+          <p>Open your demo — <strong>the link is in the messages we sent you</strong> — and spend two minutes
+            on it as a customer would. Then think about one number: <strong>what is one new customer worth to your business?</strong>
+            That number makes the call short and the decision easy.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="final-cta">
+      <h2>See you on the call.</h2>
+      <p>Fifteen minutes. Your demo on screen. Your exact price. Your decision — no pressure either way.</p>
+      <div class="cta-row">
+        <a class="btn ghost" href="../how-it-works/">Read how it works</a>
+        <a class="btn" href="https://cal.com/merolearns/15-minute-intro-call">Need a different time?</a>
+      </div>
+      <p class="fine" style="margin-top:14px">Merolearns Studio — websites for local businesses.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Merolearns Studio — websites for local businesses. Demo websites are concepts until you approve the real site.</p>
+    <p>Websites $1,000–$3,000 · Care plan $79/month, first month free, cancel any time · Deposit 40–50% on the call if you say yes.</p>
+    <p><a href="../how-it-works/">How it works</a> · <a href="https://cal.com/merolearns/15-minute-intro-call">Book a 15-minute call</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
