@@ -1,0 +1,15 @@
+{
+  "items": {
+    "D17b": {
+      "status": "na",
+      "reason": "No on-site payment: booking and any payment happen on HeyGoldie (external booking platform); this page takes no card payment, so the $1 on-site test payment does not apply. Re-check at client delivery if the client's flow takes payment on-site.",
+      "date": "2026-12-04"
+    },
+    "D5": {
+      "status": "done",
+      "evidence": "Manual contrast measurement 2026-12-04: computed ratios for solid-bg text + pixel-sampled band-median ratios for text over photos; all measured elements meet WCAG AA (4.5:1 normal, 3:1 large). Token fixes applied where axe flagged violations.",
+      "proof": "qa-shots/gate-delivery/fix-round/contrast/CONTRAST-PROOF.md",
+      "date": "2026-12-04"
+    }
+  }
+}
