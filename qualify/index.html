@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4 quick questions, then pick your call time — Merolearns Studio</title>
+<meta name="description" content="Answer 4 quick questions about your trade business, then pick a 15-minute call time. We build a demo website for your business first — you decide after seeing it. Websites $1,000–$3,000, care plan $79/month.">
+<meta property="og:title" content="4 quick questions, then pick your call time — Merolearns Studio">
+<meta property="og:description" content="Tell us about your trade business in 4 quick questions, then pick a 15-minute call time. We build a demo for your business first — you decide after seeing it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Merolearns Studio">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B45309'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23FFF9F0' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#FFF9F0; --card:#FFFFFF; --ink:#1C1917; --muted:#57534E;
+    --line:#E7DDCF; --accent:#B45309; --accent-soft:#FEF3C7; --accent-ink:#451A03;
+    --green:#166534; --green-soft:#DCFCE7; --dark:#1C1917;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header.top{padding:18px 0 0}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:1.05rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;
+    display:inline-flex;align-items:center;gap:.3em;min-height:44px;padding:0 2px}
+  .brand span{color:var(--accent)}
+  nav.topnav{display:flex;flex-wrap:wrap;align-items:center}
+  nav.topnav a{color:var(--muted);text-decoration:none;font-size:.95rem;margin-left:14px;
+    display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+  nav.topnav a:hover{color:var(--ink);text-decoration:underline}
+  nav.topnav a:focus-visible, a:focus-visible, button:focus-visible,
+  input:focus-visible, select:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  .hero{padding:30px 0 6px;text-align:center}
+  .eyebrow{display:inline-block;background:var(--accent-soft);color:var(--accent-ink);
+    font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;
+    padding:6px 14px;border-radius:999px;margin:0 0 14px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.9rem,4.6vw,2.8rem);
+    line-height:1.14;letter-spacing:-.02em;margin:0 0 12px}
+  .hero p.lede{max-width:560px;margin:0 auto 10px;color:var(--muted);font-size:1.08rem}
+  .hero p.lede strong{color:var(--ink)}
+  .steps-line{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
+  .steps-line span{background:#fff;border:1.5px solid var(--line);border-radius:999px;
+    padding:6px 14px;font-size:.92rem;font-weight:600}
+  .steps-line span b{color:var(--accent)}
+
+  .form-card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+    padding:26px 24px;margin:22px 0 8px;box-shadow:0 4px 20px rgba(28,25,23,.05)}
+  .form-card h2{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;margin:0 0 4px}
+  .form-card .form-sub{color:var(--muted);margin:0 0 18px;font-size:.98rem}
+  .field{margin:0 0 18px}
+  .field label{display:block;font-weight:700;margin:0 0 6px;font-size:1rem}
+  .field .hint{font-weight:400;color:var(--muted);font-size:.92rem}
+  .field select, .field input[type="text"], .field input[type="tel"], .field input[type="email"]{
+    width:100%;min-height:48px;padding:12px 14px;font-size:1rem;color:var(--ink);
+    background:#fff;border:1.5px solid var(--line);border-radius:10px;
+    font-family:inherit;appearance:none;-webkit-appearance:none}
+  .field select{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2357534E' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+  .field select:hover, .field input:hover{border-color:#D6C9B4}
+  .field select:focus, .field input:focus{border-color:var(--accent)}
+  .req{color:var(--accent);font-weight:700}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+  .two-col .field{display:flex;flex-direction:column;margin-bottom:0}
+  .two-col .field input{margin-top:auto}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:1.05rem;
+    text-decoration:none;padding:14px 28px;border-radius:12px;box-shadow:0 2px 10px rgba(180,83,9,.28);
+    border:0;cursor:pointer;font-family:inherit;min-height:52px}
+  .btn:hover{background:#92400E}
+  .btn[disabled]{opacity:.65;cursor:wait}
+  .btn.block{width:100%;text-align:center}
+  .fine{font-size:.88rem;color:var(--muted);text-align:center;margin:12px 0 0}
+
+  .msg{display:none;border-radius:12px;padding:18px 20px;margin:18px 0 0}
+  .msg.show{display:block}
+  .msg.success{background:var(--green-soft);border:1.5px solid var(--green)}
+  .msg.success h3{margin:0 0 6px;color:var(--green);font-size:1.2rem}
+  .msg.success p{margin:0 0 14px}
+  .msg.error{background:#FEF2F2;border:1.5px solid #B91C1C}
+  .msg.error h3{margin:0 0 6px;color:#991B1B;font-size:1.1rem}
+  .msg.error p{margin:0 0 12px;color:#7F1D1D}
+
+  .honest{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:22px 24px;margin:18px 0 0}
+  .honest h2{font-family:Georgia,"Times New Roman",serif;font-size:1.25rem;margin:0 0 10px}
+  .honest ul{margin:0;padding-left:20px;color:var(--muted)}
+  .honest li{margin:6px 0}
+  .honest li strong{color:var(--ink)}
+  .price-line{margin-top:14px;padding-top:14px;border-top:1px solid #F5EFE6;color:var(--muted);font-size:.98rem}
+  .price-line strong{color:var(--ink)}
+
+  footer{border-top:1px solid var(--line);margin-top:36px;padding:24px 0 38px;
+    color:var(--muted);font-size:.92rem;text-align:center}
+  footer p{margin:6px 0}
+  footer a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+
+  @media (max-width:640px){
+    .two-col{grid-template-columns:1fr}
+    .two-col .field{margin-bottom:18px}
+    .two-col .field:last-child{margin-bottom:0}
+    .form-card{padding:22px 18px}
+    .hero{padding-top:24px}
+    nav.topnav a{margin-left:12px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../how-it-works/">Merolearns <span>Studio</span></a>
+    <nav class="topnav" aria-label="Page">
+      <a href="../how-it-works/">How it works</a>
+      <a href="../how-it-works/#prices">Prices</a>
+      <a href="https://cal.com/merolearns/15-minute-intro-call">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <p class="eyebrow">For home-service businesses</p>
+      <h1>4 quick questions, then pick your call time.</h1>
+      <p class="lede">This takes about a minute. Answer 4 quick questions about your business,
+        then pick a time for a <strong>15-minute call</strong>. On the call we walk through a
+        demo website we build for your business first — <strong>you decide after seeing it</strong>,
+        yes or no, no pressure either way.</p>
+      <div class="steps-line" aria-label="How this page works">
+        <span><b>1</b> Answer 4 questions</span>
+        <span><b>2</b> Pick a 15-minute time</span>
+        <span><b>3</b> See your demo on the call</span>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h2>Tell us about your business</h2>
+      <p class="form-sub">Four questions. The last one is how we reach you about the call.</p>
+
+      <form id="qualify-form" novalidate>
+        <div class="field">
+          <label for="trade">1. What trade are you in? <span class="req" aria-hidden="true">*</span></label>
+          <select id="trade" name="trade" required>
+            <option value="">Choose your trade…</option>
+            <option value="HVAC">HVAC</option>
+            <option value="Plumbing">Plumbing</option>
+            <option value="Electrical">Electrical</option>
+            <option value="Handyman">Handyman</option>
+            <option value="Cleaning">Cleaning</option>
+            <option value="Landscaping">Landscaping</option>
+            <option value="Concrete">Concrete</option>
+            <option value="Fencing/Decking">Fencing / Decking</option>
+            <option value="Other home services">Other home services</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="website_situation">2. What is your website situation right now? <span class="req" aria-hidden="true">*</span></label>
+          <select id="website_situation" name="website_situation" required>
+            <option value="">Choose one…</option>
+            <option value="No website">No website</option>
+            <option value="Only Facebook or Instagram">Only Facebook or Instagram</option>
+            <option value="Only a booking page like Booksy">Only a booking page like Booksy</option>
+            <option value="I have a website">I have a website</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="jobs_goal">3. How many extra jobs a month would make this worth it? <span class="req" aria-hidden="true">*</span></label>
+          <select id="jobs_goal" name="jobs_goal" required>
+            <option value="">Choose a range…</option>
+            <option value="1–5 extra jobs a month">1–5 extra jobs a month</option>
+            <option value="6–15 extra jobs a month">6–15 extra jobs a month</option>
+            <option value="16–30 extra jobs a month">16–30 extra jobs a month</option>
+            <option value="30+ extra jobs a month">30+ extra jobs a month</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="name">4. Your name <span class="req" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Sam Carter" required>
+        </div>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="phone">Phone number <span class="req" aria-hidden="true">*</span> <span class="hint">(so we can confirm the call)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. (555) 123-4567" required>
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="hint">(optional)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          </div>
+        </div>
+
+        <button class="btn block" id="submit-btn" type="submit">Send my answers</button>
+        <p class="fine">Next step after you send: pick your 15-minute call time. No payment on this page.</p>
+
+        <div class="msg success" id="success-msg" role="status" aria-live="polite">
+          <h3>Thanks — now pick your 15-minute call time</h3>
+          <p>Your answers are in. Pick a time that works for you and we will walk through your demo together on the call.</p>
+          <a class="btn" href="https://cal.com/merolearns/15-minute-intro-call">Pick my call time</a>
+          <p class="fine" style="text-align:left;margin-top:10px">Taking you to the calendar in a moment — or tap the button above.</p>
+        </div>
+
+        <div class="msg error" id="error-msg" role="alert">
+          <h3>That did not go through</h3>
+          <p id="error-detail">Something went wrong sending your answers. You can still book the call directly — we will ask the same questions there.</p>
+          <a class="btn" href="https://cal.com/merolearns/15-minute-intro-call">Book my 15-minute call</a>
+        </div>
+      </form>
+    </div>
+
+    <div class="honest">
+      <h2>Straight answers before you book</h2>
+      <ul>
+        <li><strong>We build a demo for your business first.</strong> You see it on the call and decide after seeing it — a clear yes or no is all we ask.</li>
+        <li><strong>The call is 15 minutes.</strong> We walk through your demo, talk about what one new customer is worth to you, and give you the exact price for your business.</li>
+        <li><strong>No pressure either way.</strong> If it is not for you, that is a fine answer.</li>
+      </ul>
+      <p class="price-line">Prices, plainly: websites <strong>$1,000–$3,000</strong> one-off depending on what your business needs.
+        Optional care plan <strong>$79/month</strong>, first month free, cancel any time.
+        If you say yes on the call, the deposit is <strong>40–50%</strong> — agreed with you before anything is invoiced.
+        Full details are on the <a href="../how-it-works/">how-it-works page</a>.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Merolearns Studio — websites for local businesses.</p>
+    <p>Websites $1,000–$3,000 · Care plan $79/month, first month free · <a href="https://cal.com/merolearns/15-minute-intro-call">Book a 15-minute call</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var CAL_URL = 'https://cal.com/merolearns/15-minute-intro-call';
+  var form = document.getElementById('qualify-form');
+  var btn = document.getElementById('submit-btn');
+  var successMsg = document.getElementById('success-msg');
+  var errorMsg = document.getElementById('error-msg');
+  var errorDetail = document.getElementById('error-detail');
+
+  function val(id) {
+    var el = document.getElementById(id);
+    return el ? String(el.value || '').trim() : '';
+  }
+
+  function showError(message) {
+    if (message) errorDetail.textContent = message;
+    errorMsg.classList.add('show');
+    successMsg.classList.remove('show');
+    btn.disabled = false;
+    btn.textContent = 'Send my answers';
+    errorMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    errorMsg.classList.remove('show');
+    successMsg.classList.remove('show');
+
+    var payload = {
+      access_key: '4d68cf04-1c5a-4cae-b584-9af9eb997e01',
+      subject: 'Pilot qualifier',
+      trade: val('trade'),
+      website_situation: val('website_situation'),
+      jobs_goal: val('jobs_goal'),
+      name: val('name'),
+      phone: val('phone'),
+      email: val('email')
+    };
+
+    // Basic client-side checks (the form also carries required attributes).
+    if (!payload.trade || !payload.website_situation || !payload.jobs_goal || !payload.name || !payload.phone) {
+      showError('Please fill in questions 1–4, including your phone number, then send again. You can also book the call directly below.');
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (res) {
+        return res.json().catch(function () { return { success: res.ok }; });
+      })
+      .then(function (data) {
+        if (data && data.success) {
+          successMsg.classList.add('show');
+          btn.disabled = false;
+          btn.textContent = 'Sent ✓';
+          successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          // Auto-redirect to the calendar after a short pause; the button stays either way.
+          setTimeout(function () { window.location.href = CAL_URL; }, 1500);
+        } else {
+          showError('The form service did not accept that submission. You can still book the call directly — we will ask the same questions there.');
+        }
+      })
+      .catch(function () {
+        showError('We could not reach the form service just now (it may be a connection hiccup). You can still book the call directly — we will ask the same questions there.');
+      });
+  });
+})();
+</script>
+
+</body>
+</html>
