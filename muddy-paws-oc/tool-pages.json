@@ -1,0 +1,26 @@
+{
+ "business": "Muddy Paws OC",
+ "slug": "muddy-paws-oc",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Full Groom",
+   "tool": "tools/dog-grooming-cost-estimator/index.html"
+  },
+  {
+   "service": "Bath & Brush",
+   "tool": "tools/dog-grooming-cost-estimator/index.html"
+  },
+  {
+   "service": "De-shedding Treatment",
+   "tool": "tools/dog-grooming-cost-estimator/index.html"
+  },
+  {
+   "service": "Nail Trim",
+   "tool": "tools/dog-grooming-cost-estimator/index.html"
+  }
+ ]
+}
