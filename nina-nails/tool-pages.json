@@ -1,0 +1,34 @@
+{
+ "business": "Nina Nails",
+ "slug": "nina-nails",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "listed",
+ "pricing_source": "HeyGoldie",
+ "primary_services": [
+  {
+   "service": "Manicure",
+   "tool": "tools/nail-service-price-calculator/index.html"
+  },
+  {
+   "service": "Gel Mani",
+   "tool": "tools/nail-service-price-calculator/index.html"
+  },
+  {
+   "service": "Full Set Acrylics",
+   "tool": "tools/nail-service-price-calculator/index.html"
+  },
+  {
+   "service": "Mani/pedi",
+   "tool": "tools/nail-service-price-calculator/index.html"
+  },
+  {
+   "service": "Pedicure",
+   "tool": "tools/nail-service-price-calculator/index.html"
+  },
+  {
+   "service": "Gel pedicure",
+   "tool": "tools/nail-service-price-calculator/index.html"
+  }
+ ]
+}
