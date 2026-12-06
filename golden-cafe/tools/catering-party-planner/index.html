@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catering &amp; Party Planner in Miami | Golden Cafe</title>
+<meta name="description" content="Free cafe catering planner tool from Golden Cafe in Miami. Runs entirely in your browser. Call +1 786-622-0899.">
+<link rel="canonical" href="https://merolearns.github.io/demo-sites/golden-cafe/tools/catering-party-planner/">
+<meta property="og:title" content="Catering &amp; Party Planner in Miami | Golden Cafe">
+<meta property="og:description" content="Free cafe catering planner tool from Golden Cafe in Miami. Runs entirely in your browser. Call +1 786-622-0899.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://merolearns.github.io/demo-sites/golden-cafe/tools/catering-party-planner/">
+<meta property="og:image" content="https://merolearns.github.io/demo-sites/golden-cafe/og.webp">
+<meta name="theme-color" content="#B8860B">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>:root{--bg:#16110C;--bg2:#1E1710;--ink:#F5EBDD;--muted:#A89880;--accent:#E8A33D;--accent-text:#E8A33D;--accent-ink:#2A1A10;--card:#211A12;--line:rgba(232,163,61,.22);--font-display:'Playfair Display',Georgia,serif;--font-body:'Inter',system-ui,sans-serif;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;color-scheme:dark}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0 0 .5rem;overflow-wrap:break-word}
+p{margin:0 0 1rem;overflow-wrap:break-word}
+a{color:var(--accent-text)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:880px;margin:0 auto;padding:0 1.1rem 3.5rem}
+.demo-badge{position:static;display:flex;align-items:center;justify-content:center;gap:.75rem;margin:0;background:var(--card);border-bottom:1px solid var(--line);color:var(--muted);padding:.7rem 1rem;font-size:.78rem;text-align:center}
+.demo-badge button{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:1rem}
+.demo-badge button:active{transform:scale(.96)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{font-family:var(--font-display);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.topbar .call{font-weight:600;text-decoration:none}
+.hero{padding:2.2rem 0 1.2rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:700;color:var(--accent-text);margin:0 0 .6rem}
+.lede{font-size:1.08rem;color:var(--muted);max-width:42rem}
+.privacy{display:flex;gap:.6rem;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;margin:1.2rem 0}
+.privacy svg{flex:0 0 auto;margin-top:.15rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;margin:1.4rem 0}
+.card h2{font-size:1.35rem}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:0 0 1rem}
+legend{font-weight:700;padding:0 .4rem}
+label{display:block;font-weight:600;margin:0 0 .35rem}
+.hint{font-size:.88rem;color:var(--muted);margin:.2rem 0 .6rem}
+select,input[type=number]{width:100%;max-width:100%;padding:.7rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;min-height:48px}
+.choice{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .6rem;border-radius:10px}
+.choice:hover{background:var(--bg2)}
+.choice input{width:22px;height:22px;flex:0 0 auto;margin-top:.15rem;accent-color:var(--accent)}
+.choice .c-name{font-weight:600}
+.choice .c-desc{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.choice .c-price{margin-left:auto;font-weight:700;white-space:nowrap}
+.result{border-top:2px dashed var(--line);margin-top:1.2rem;padding-top:1.1rem}
+.result .r-label{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0}
+.result .r-big{font-family:var(--font-display);font-size:2.2rem;font-weight:700;margin:.15rem 0 .3rem}
+.r-lines{margin:.6rem 0;padding:0;list-style:none}
+.r-lines li{display:flex;justify-content:space-between;gap:1rem;padding:.3rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.disclaimer{font-size:.88rem;color:var(--muted);background:var(--bg2);border-radius:10px;padding:.7rem .9rem;margin-top:.9rem}
+.sample-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--accent-text);color:var(--accent-text);border-radius:999px;padding:.15rem .55rem;margin-bottom:.5rem}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .5rem;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.num,th.num{text-align:right;white-space:nowrap}
+ol.steps{padding-left:1.3rem}
+ol.steps li{margin-bottom:.55rem}
+details{border:1px solid var(--line);border-radius:12px;padding:.4rem 1rem;margin-bottom:.7rem;background:var(--card)}
+summary{font-weight:700;cursor:pointer;padding:.6rem 0;min-height:44px}
+details p{color:var(--muted)}
+.cta-block{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:1.6rem;margin:1.6rem 0;text-align:center}
+.cta-block h2{font-size:1.4rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;min-height:52px;font-size:1.02rem;transition:transform .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-ghost{display:inline-block;border:2px solid var(--accent-text);color:var(--accent-text);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;min-height:52px;margin-left:.5rem;transition:transform .15s ease}
+.btn-ghost:active{transform:scale(.97)}
+.fact{font-size:.95rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;color:var(--muted);font-size:.9rem}
+.consent-bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:1rem;z-index:40}
+.consent-bar .inner{max-width:880px;margin:0 auto;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.consent-bar p{margin:0;flex:1 1 280px;font-size:.92rem}
+.consent-bar button{min-height:48px;padding:.7rem 1.3rem;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.consent-bar button:active{transform:scale(.97)}
+.c-accept{background:var(--accent);color:var(--accent-ink);border:0}
+.c-decline{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:.6rem;margin:.4rem 0 0 2rem}
+.qty input{width:84px}
+@media (max-width:560px){.result .r-big{font-size:1.8rem}.btn-ghost{margin-left:0;margin-top:.6rem}.card{padding:1.1rem}.choice .c-price{font-size:.92rem}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much coffee do I need for 50 guests?", "acceptedAnswer": {"@type": "Answer", "text": "A standard catering ratio is about 1.5 cups per guest for a short event, so 50 guests need roughly 75 cups, which is about 4.7 gallons or five 1-gallon urns. The planner adjusts the ratio for longer events."}}, {"@type": "Question", "name": "How many pastries per person?", "acceptedAnswer": {"@type": "Answer", "text": "Plan on about 1.2 pastries per guest for a coffee-and-pastry spread, so 50 guests need about 60 pastries. A fuller breakfast spread runs closer to 1.6 per guest."}}, {"@type": "Question", "name": "What can Golden Cafe serve?", "acceptedAnswer": {"@type": "Answer", "text": "Golden Cafe's menu covers Espresso & Drinks, Bakery & Breakfast and Desserts. The planner's four spreads are built from those three categories. Call +1 786-622-0899 to talk through a menu for your event."}}, {"@type": "Question", "name": "Are the budget ranges Golden Cafe's prices?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are sample planning ranges for this demo concept, shown so you can budget. Golden Cafe has not published catering prices, so call +1 786-622-0899 for current pricing."}}, {"@type": "Question", "name": "How far ahead should I call?", "acceptedAnswer": {"@type": "Answer", "text": "As early as you can, especially for larger groups. Call Golden Cafe at +1 786-622-0899 and ask about lead times for your date and guest count."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Catering & Party Planner in Miami", "url": "https://merolearns.github.io/demo-sites/golden-cafe/tools/catering-party-planner/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Golden Cafe", "telephone": "+17866220899", "address": "1200 Brickell Ave, Miami"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Golden Cafe", "item": "https://merolearns.github.io/demo-sites/golden-cafe/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://merolearns.github.io/demo-sites/golden-cafe/"}, {"@type": "ListItem", "position": 3, "name": "Catering & Party Planner in Miami", "item": "https://merolearns.github.io/demo-sites/golden-cafe/tools/catering-party-planner/"}]}</script>
+</head>
+<body>
+
+<div class="demo-badge" role="note">Demo concept — not affiliated with Golden Cafe<button type="button" aria-label="Dismiss demo notice" onclick="this.parentElement.remove()">&times;</button></div>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="../../">Golden Cafe</a>
+<a class="call" href="tel:+17866220899">Call +1 786-622-0899</a>
+</header>
+<section class="hero">
+<p class="eyebrow">Free tool · Cafe in Miami</p>
+<h1>Catering &amp; Party Planner in Miami</h1>
+<p class="lede">Tell the planner your guest count and the kind of spread you want. It works out coffee, pastry and dessert quantities using standard catering ratios, plus a sample budget range to plan with.</p>
+
+<div class="privacy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p style="margin:0"><strong>Private by design.</strong> This tool runs entirely in your browser. Nothing you enter leaves your device, and there is no sign-up.</p></div>
+</section>
+
+<section class="card" aria-labelledby="tool-h">
+<span class="sample-tag">Sample budget ranges</span>
+<h2 id="tool-h">Plan your event</h2>
+<p class="hint">Sample planning ranges for this demo concept. Golden Cafe has not published catering prices; call for current pricing.</p>
+<label for="c-guests">Expected guests</label>
+<input type="number" id="c-guests" min="5" max="500" value="50" inputmode="numeric">
+<label for="c-spread">Spread</label>
+<select id="c-spread"><option value="0">Coffee &amp; pastries</option><option value="1">Bakery breakfast</option><option value="2">Dessert table</option><option value="3">Full cafe spread</option></select>
+<label for="c-hours">Event length (hours)</label>
+<select id="c-hours"><option value="1">About 1 hour</option><option value="2" selected>About 2 hours</option><option value="3">About 3 hours</option><option value="4">4 hours or more</option></select>
+<div class="result" aria-live="polite">
+<p class="r-label">Sample budget range</p>
+<p class="r-big" id="c-big">—</p>
+<ul class="r-lines" id="c-lines"></ul>
+<p class="disclaimer">Quantities use standard catering ratios. Budget ranges are samples for planning; Golden Cafe confirms the menu and current pricing when you call.</p>
+</div>
+</section>
+<section class="card" aria-labelledby="howto-h"><h2 id="howto-h">How to use this tool</h2><ol class="steps"><li>Enter how many guests you expect. Plan for the number you invited, not the number who replied, so nobody goes without.</li><li>Pick the spread: coffee and pastries, a bakery breakfast, a dessert table, or the full cafe spread.</li><li>Set how long the event runs. Longer events need a little more coffee.</li><li>Read the quantities and sample budget range, then call Golden Cafe to confirm the menu and current pricing.</li></ol></section>
+<section class="card" aria-labelledby="prices-h">
+<h2 id="prices-h">Planning ratios and sample budget ranges</h2>
+<div class="table-wrap"><table><thead><tr><th>Spread</th><th class="num">Coffee / guest</th><th class="num">Pastries / guest</th><th class="num">Desserts / guest</th><th class="num">Sample budget / guest</th></tr></thead>
+<tbody><tr><td>Coffee &amp; pastries</td><td class='num'>1.5 cups</td><td class='num'>1.2</td><td class='num'>0.0</td><td class='num'>$9 to $15</td></tr><tr><td>Bakery breakfast</td><td class='num'>1.8 cups</td><td class='num'>1.6</td><td class='num'>0.3</td><td class='num'>$14 to $22</td></tr><tr><td>Dessert table</td><td class='num'>1.2 cups</td><td class='num'>0.4</td><td class='num'>1.5</td><td class='num'>$10 to $16</td></tr><tr><td>Full cafe spread</td><td class='num'>2.0 cups</td><td class='num'>1.5</td><td class='num'>1.0</td><td class='num'>$18 to $28</td></tr></tbody></table></div>
+<p class="hint">Ratios are standard catering planning guides. Budget ranges are samples for this demo concept, not Golden Cafe prices.</p>
+</section>
+<section class="card" aria-labelledby="more-h"><h2 id="more-h">More from Golden Cafe</h2><ul class="r-lines" style="border:0"><li>Catering &amp; events</li><li>Espresso &amp; Drinks</li><li>Bakery &amp; Breakfast</li><li>Desserts</li></ul><p class="hint">See the full service list on the <a href="../../">Golden Cafe home page</a>, or call <a href="tel:+17866220899">+1 786-622-0899</a>.</p></section>
+<section aria-labelledby="faq-h"><h2 id="faq-h" style="margin:1.6rem 0 .8rem">Questions, answered</h2><details><summary>How much coffee do I need for 50 guests?</summary><p>A standard catering ratio is about 1.5 cups per guest for a short event, so 50 guests need roughly 75 cups, which is about 4.7 gallons or five 1-gallon urns. The planner adjusts the ratio for longer events.</p></details><details><summary>How many pastries per person?</summary><p>Plan on about 1.2 pastries per guest for a coffee-and-pastry spread, so 50 guests need about 60 pastries. A fuller breakfast spread runs closer to 1.6 per guest.</p></details><details><summary>What can Golden Cafe serve?</summary><p>Golden Cafe&#x27;s menu covers Espresso &amp; Drinks, Bakery &amp; Breakfast and Desserts. The planner&#x27;s four spreads are built from those three categories. Call +1 786-622-0899 to talk through a menu for your event.</p></details><details><summary>Are the budget ranges Golden Cafe&#x27;s prices?</summary><p>No. They are sample planning ranges for this demo concept, shown so you can budget. Golden Cafe has not published catering prices, so call +1 786-622-0899 for current pricing.</p></details><details><summary>How far ahead should I call?</summary><p>As early as you can, especially for larger groups. Call Golden Cafe at +1 786-622-0899 and ask about lead times for your date and guest count.</p></details></section>
+<section class="cta-block" aria-labelledby="cta-h">
+<h2 id="cta-h">Ready when you are</h2>
+<p>Use your estimate as a starting point, then let Golden Cafe confirm the real details for you.</p>
+<p><a class="btn" href="tel:+17866220899">Call Golden Cafe</a></p>
+<p class="fact">Prefer to browse first? <a href="../../">See the full Golden Cafe site</a>.</p>
+</section>
+
+<footer>
+<p><strong>Golden Cafe</strong> · 1200 Brickell Ave, Miami · <a href="tel:+17866220899">+1 786-622-0899</a></p>
+<p>This free tool runs entirely in your browser. Estimates are planning guides, not quotes.</p>
+</footer>
+</div>
+
+
+<div class="consent-bar" id="consent-bar" role="region" aria-label="Analytics consent" hidden>
+<div class="inner">
+<p>We use privacy-friendly analytics (Cloudflare) to count visits. It loads only if you accept. The tool above works either way.</p>
+<button type="button" class="c-accept" id="consent-yes">Accept analytics</button>
+<button type="button" class="c-decline" id="consent-no">No thanks</button>
+</div>
+</div>
+<script>
+(function () {
+  var KEY = "cf-consent";
+  function loadBeacon() {
+    var s = document.createElement("script");
+    s.type = "module";
+    s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    s.setAttribute("data-cf-beacon", JSON.stringify({ token: "ca46a93820eb41b592f6e5682303e9e7" }));
+    document.body.appendChild(s);
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved === "yes") { loadBeacon(); return; }
+  if (saved === "no") { return; }
+  var bar = document.getElementById("consent-bar");
+  bar.hidden = false;
+  document.getElementById("consent-yes").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "yes"); } catch (e) {}
+    bar.hidden = true;
+    loadBeacon();
+  });
+  document.getElementById("consent-no").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "no"); } catch (e) {}
+    bar.hidden = true;
+  });
+})();
+</script>
+
+
+<script id="tool-js">
+(function () {
+  var D = {"spreads": [{"name": "Coffee & pastries", "lo": 9, "hi": 15, "drinks": 1.5, "pastries": 1.2, "desserts": 0.0}, {"name": "Bakery breakfast", "lo": 14, "hi": 22, "drinks": 1.8, "pastries": 1.6, "desserts": 0.3}, {"name": "Dessert table", "lo": 10, "hi": 16, "drinks": 1.2, "pastries": 0.4, "desserts": 1.5}, {"name": "Full cafe spread", "lo": 18, "hi": 28, "drinks": 2.0, "pastries": 1.5, "desserts": 1.0}]};
+  var guests = document.getElementById("c-guests");
+  var spread = document.getElementById("c-spread");
+  var hours = document.getElementById("c-hours");
+  var big = document.getElementById("c-big");
+  var lines = document.getElementById("c-lines");
+  function m(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function line(a, b) {
+    var li = document.createElement("li");
+    var s1 = document.createElement("span"); s1.textContent = a;
+    var s2 = document.createElement("span"); s2.textContent = b;
+    li.appendChild(s1); li.appendChild(s2); lines.appendChild(li);
+  }
+  function calc() {
+    var g = Math.max(5, Math.min(500, parseInt(guests.value, 10) || 0));
+    var s = D.spreads[+spread.value];
+    var h = +hours.value;
+    var drinkRatio = s.drinks + Math.max(0, h - 2) * 0.3;
+    var cups = Math.ceil(g * drinkRatio);
+    var gallons = (cups / 16).toFixed(1);
+    var urns = Math.ceil(cups / 16);
+    big.textContent = m(g * s.lo) + " to " + m(g * s.hi);
+    lines.textContent = "";
+    line("Coffee & drinks", cups + " cups (about " + gallons + " gallons, " + urns + " urn" + (urns > 1 ? "s" : "") + ")");
+    if (s.pastries) line("Pastries & bakery", Math.ceil(g * s.pastries) + " pieces");
+    if (s.desserts) line("Desserts", Math.ceil(g * s.desserts) + " pieces");
+    line("Water", Math.ceil(g * 0.6) + " bottles or a dispenser");
+    line("Sample budget per guest", m(s.lo) + " to " + m(s.hi));
+  }
+  [guests, spread, hours].forEach(function (el) {
+    el.addEventListener("input", calc); el.addEventListener("change", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
