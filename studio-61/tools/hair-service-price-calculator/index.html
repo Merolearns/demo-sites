@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hair Service Price Calculator in Coral Gables | Studio 61</title>
+<meta name="description" content="Free hair salon prices tool from Studio 61 in Coral Gables. Runs entirely in your browser. Call +1 305-979-7556.">
+<link rel="canonical" href="https://merolearns.github.io/demo-sites/studio-61/tools/hair-service-price-calculator/">
+<meta property="og:title" content="Hair Service Price Calculator in Coral Gables | Studio 61">
+<meta property="og:description" content="Free hair salon prices tool from Studio 61 in Coral Gables. Runs entirely in your browser. Call +1 305-979-7556.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://merolearns.github.io/demo-sites/studio-61/tools/hair-service-price-calculator/">
+<meta property="og:image" content="https://merolearns.github.io/demo-sites/studio-61/og.webp">
+<meta name="theme-color" content="#141009">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>:root{--bg:#141009;--bg2:#1E160D;--ink:#F7F1E5;--muted:#B9A98C;--accent:#E8622C;--accent-text:#E8622C;--accent-ink:#141009;--card:#1E160D;--line:rgba(247,241,229,.14);--font-display:'Fraunces',Georgia,serif;--font-body:'Inter',system-ui,sans-serif;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;color-scheme:dark}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0 0 .5rem;overflow-wrap:break-word}
+p{margin:0 0 1rem;overflow-wrap:break-word}
+a{color:var(--accent-text)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:880px;margin:0 auto;padding:0 1.1rem 3.5rem}
+.demo-badge{position:static;display:flex;align-items:center;justify-content:center;gap:.75rem;margin:0;background:var(--card);border-bottom:1px solid var(--line);color:var(--muted);padding:.7rem 1rem;font-size:.78rem;text-align:center}
+.demo-badge button{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:1rem}
+.demo-badge button:active{transform:scale(.96)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{font-family:var(--font-display);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.topbar .call{font-weight:600;text-decoration:none}
+.hero{padding:2.2rem 0 1.2rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:700;color:var(--accent-text);margin:0 0 .6rem}
+.lede{font-size:1.08rem;color:var(--muted);max-width:42rem}
+.privacy{display:flex;gap:.6rem;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;margin:1.2rem 0}
+.privacy svg{flex:0 0 auto;margin-top:.15rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;margin:1.4rem 0}
+.card h2{font-size:1.35rem}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:0 0 1rem}
+legend{font-weight:700;padding:0 .4rem}
+label{display:block;font-weight:600;margin:0 0 .35rem}
+.hint{font-size:.88rem;color:var(--muted);margin:.2rem 0 .6rem}
+select,input[type=number]{width:100%;max-width:100%;padding:.7rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;min-height:48px}
+.choice{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .6rem;border-radius:10px}
+.choice:hover{background:var(--bg2)}
+.choice input{width:22px;height:22px;flex:0 0 auto;margin-top:.15rem;accent-color:var(--accent)}
+.choice .c-name{font-weight:600}
+.choice .c-desc{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.choice .c-price{margin-left:auto;font-weight:700;white-space:nowrap}
+.result{border-top:2px dashed var(--line);margin-top:1.2rem;padding-top:1.1rem}
+.result .r-label{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0}
+.result .r-big{font-family:var(--font-display);font-size:2.2rem;font-weight:700;margin:.15rem 0 .3rem}
+.r-lines{margin:.6rem 0;padding:0;list-style:none}
+.r-lines li{display:flex;justify-content:space-between;gap:1rem;padding:.3rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.disclaimer{font-size:.88rem;color:var(--muted);background:var(--bg2);border-radius:10px;padding:.7rem .9rem;margin-top:.9rem}
+.sample-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--accent-text);color:var(--accent-text);border-radius:999px;padding:.15rem .55rem;margin-bottom:.5rem}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .5rem;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.num,th.num{text-align:right;white-space:nowrap}
+ol.steps{padding-left:1.3rem}
+ol.steps li{margin-bottom:.55rem}
+details{border:1px solid var(--line);border-radius:12px;padding:.4rem 1rem;margin-bottom:.7rem;background:var(--card)}
+summary{font-weight:700;cursor:pointer;padding:.6rem 0;min-height:44px}
+details p{color:var(--muted)}
+.cta-block{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:1.6rem;margin:1.6rem 0;text-align:center}
+.cta-block h2{font-size:1.4rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;min-height:52px;font-size:1.02rem;transition:transform .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-ghost{display:inline-block;border:2px solid var(--accent-text);color:var(--accent-text);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;min-height:52px;margin-left:.5rem;transition:transform .15s ease}
+.btn-ghost:active{transform:scale(.97)}
+.fact{font-size:.95rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;color:var(--muted);font-size:.9rem}
+.consent-bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:1rem;z-index:40}
+.consent-bar .inner{max-width:880px;margin:0 auto;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.consent-bar p{margin:0;flex:1 1 280px;font-size:.92rem}
+.consent-bar button{min-height:48px;padding:.7rem 1.3rem;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.consent-bar button:active{transform:scale(.97)}
+.c-accept{background:var(--accent);color:var(--accent-ink);border:0}
+.c-decline{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:.6rem;margin:.4rem 0 0 2rem}
+.qty input{width:84px}
+@media (max-width:560px){.result .r-big{font-size:1.8rem}.btn-ghost{margin-left:0;margin-top:.6rem}.card{padding:1.1rem}.choice .c-price{font-size:.92rem}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is balayage in Coral Gables?", "acceptedAnswer": {"@type": "Answer", "text": "At Studio 61, Balayage is listed at $280 for 2 hours 5 minutes, including a gloss finish. Longer hair adds a length charge: Medium +$15, Long +$30, Extra-long +$50."}}, {"@type": "Question", "name": "Does hair length change the price?", "acceptedAnswer": {"@type": "Answer", "text": "For cuts and colour, yes. Studio 61 lists length adders of +$15 for Medium, +$30 for Long and +$50 for Extra-long hair. Services like a Men's Haircut and Boogie Curls do not carry a length charge."}}, {"@type": "Question", "name": "How much is a Touch Up?", "acceptedAnswer": {"@type": "Answer", "text": "A Touch Up is listed at $75 for 45 minutes when roots are 4 to 5 weeks grown out, and $80 at 6 to 7 weeks. It is root colour without a blow-dry; a blow-dry finish can be added for $20."}}, {"@type": "Question", "name": "Are these prices final?", "acceptedAnswer": {"@type": "Answer", "text": "They are Studio 61's listed prices on Booksy. Your stylist confirms the final price with you at consultation, before any work begins."}}, {"@type": "Question", "name": "How do I book?", "acceptedAnswer": {"@type": "Answer", "text": "Studio 61 takes bookings on Booksy, where you pick your service, day and time. You can also call +1 305-979-7556."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Hair Service Price Calculator in Coral Gables", "url": "https://merolearns.github.io/demo-sites/studio-61/tools/hair-service-price-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Studio 61", "telephone": "+13059797556", "address": "155 Majorca Ave, Coral Gables"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Studio 61", "item": "https://merolearns.github.io/demo-sites/studio-61/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://merolearns.github.io/demo-sites/studio-61/"}, {"@type": "ListItem", "position": 3, "name": "Hair Service Price Calculator in Coral Gables", "item": "https://merolearns.github.io/demo-sites/studio-61/tools/hair-service-price-calculator/"}]}</script>
+</head>
+<body>
+
+<div class="demo-badge" role="note">Demo concept — not affiliated with Studio 61<button type="button" aria-label="Dismiss demo notice" onclick="this.parentElement.remove()">&times;</button></div>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="../../">Studio 61</a>
+<a class="call" href="tel:+13059797556">Call +1 305-979-7556</a>
+</header>
+<section class="hero">
+<p class="eyebrow">Free tool · Hair Salon in Coral Gables</p>
+<h1>Hair Service Price Calculator in Coral Gables</h1>
+<p class="lede">Build your appointment from Studio 61&#x27;s listed prices: pick a service, your hair length and any add-ons, and see the itemised total and chair time before you book.</p>
+<p class="fact">Rated 4.9 from 112 reviews on Booksy.</p>
+<div class="privacy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p style="margin:0"><strong>Private by design.</strong> This tool runs entirely in your browser. Nothing you enter leaves your device, and there is no sign-up.</p></div>
+</section>
+
+<section class="card" aria-labelledby="tool-h">
+<h2 id="tool-h">Build your appointment</h2>
+<p class="hint">Prices as listed by Studio 61 on Booksy. Your stylist confirms the final price with you before starting.</p>
+<label for="s-service">Service</label>
+<select id="s-service"><option value="0">Hair Cuts ($95)</option><option value="1">Men&#x27;s Haircut ($50)</option><option value="2">Balayage ($280)</option><option value="3">Full Color ($120)</option><option value="4">Touch Up ($75)</option><option value="5">Boogie Curls ($20)</option></select>
+<p class="hint" id="s-service-desc"></p>
+<div id="s-touchup-wrap" hidden>
+<label for="s-touchup">Time since last colour</label>
+<select id="s-touchup"><option value="75">4 to 5 weeks ($75)</option><option value="80">6 to 7 weeks ($80)</option></select>
+</div>
+<div id="s-length-wrap">
+<label for="s-length">Hair length</label>
+<select id="s-length"><option value="0">Short (included)</option><option value="1">Medium (+$15)</option><option value="2">Long (+$30)</option><option value="3">Extra-long (+$50)</option></select>
+</div>
+<fieldset><legend>Add-ons</legend><div class="choice"><input type="checkbox" id="a-gloss" value="gloss"><label for="a-gloss" style="margin:0"><span class="c-name">Gloss finish</span></label><span class="c-price">+$25</span></div><div class="choice"><input type="checkbox" id="a-repair" value="repair"><label for="a-repair" style="margin:0"><span class="c-name">Deep-repair treatment</span></label><span class="c-price">+$35</span></div><div class="choice"><input type="checkbox" id="a-blowdry" value="blowdry"><label for="a-blowdry" style="margin:0"><span class="c-name">Blow-dry finish</span></label><span class="c-price">+$20</span></div>
+<p class="hint">Add-ons already included in your service are marked and add nothing.</p></fieldset>
+<div class="result" aria-live="polite">
+<p class="r-label">Your total</p>
+<p class="r-big" id="s-big">—</p>
+<ul class="r-lines" id="s-lines"></ul>
+<p class="disclaimer">Total from Studio 61&#x27;s listed prices on Booksy. Your stylist confirms the final price with you before starting.</p>
+</div>
+</section>
+<section class="card" aria-labelledby="howto-h"><h2 id="howto-h">How to use this tool</h2><ol class="steps"><li>Pick the service you are thinking about, from a Hair Cut to Balayage.</li><li>Choose your hair length. Longer hair uses more product and time, so colour and cut services add a length charge.</li><li>Tick any add-ons, like a gloss finish or a deep-repair treatment. Anything already included in your service is marked and costs nothing extra.</li><li>Check the itemised total and chair time, then book the same service on Booksy.</li></ol></section>
+<section class="card" aria-labelledby="prices-h">
+<h2 id="prices-h">Studio 61 listed prices</h2>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>Details</th><th class="num">Listed price</th><th class="num">Chair time</th></tr></thead>
+<tbody><tr><td>Hair Cuts</td><td>Cut with blow dry.</td><td class='num'>$95</td><td class='num'>60 min</td></tr><tr><td>Men&#x27;s Haircut</td><td>Hot towel, scissors and/or clippers, plus blow dry.</td><td class='num'>$50</td><td class='num'>30 min</td></tr><tr><td>Balayage</td><td>Hand-painted dimension with a gloss finish.</td><td class='num'>$280</td><td class='num'>125 min</td></tr><tr><td>Full Color</td><td>Roots-to-ends colour.</td><td class='num'>$120</td><td class='num'>60 min</td></tr><tr><td>Touch Up</td><td>Root colour, no blow-dry. 4 to 5 weeks $75; 6 to 7 weeks $80.</td><td class='num'>$75</td><td class='num'>45 min</td></tr><tr><td>Boogie Curls</td><td>Waves only. No wash, no blow-dry.</td><td class='num'>$20</td><td class='num'>30 min</td></tr></tbody></table></div>
+<p class="hint">Length adders for cuts and colour: Medium +$15, Long +$30, Extra-long +$50. Add-ons: Gloss finish +$25, Deep-repair treatment +$35, Blow-dry finish +$20.</p>
+</section>
+<section class="card" aria-labelledby="more-h"><h2 id="more-h">More from Studio 61</h2><ul class="r-lines" style="border:0"><li>Hair Cuts</li><li>Balayage</li><li>Full Color</li><li>Men&#x27;s Haircut</li><li>Touch Up</li><li>Boogie Curls</li></ul><p class="hint">See the full service list on the <a href="../../">Studio 61 home page</a>, or call <a href="tel:+13059797556">+1 305-979-7556</a>.</p></section>
+<section aria-labelledby="faq-h"><h2 id="faq-h" style="margin:1.6rem 0 .8rem">Questions, answered</h2><details><summary>How much is balayage in Coral Gables?</summary><p>At Studio 61, Balayage is listed at $280 for 2 hours 5 minutes, including a gloss finish. Longer hair adds a length charge: Medium +$15, Long +$30, Extra-long +$50.</p></details><details><summary>Does hair length change the price?</summary><p>For cuts and colour, yes. Studio 61 lists length adders of +$15 for Medium, +$30 for Long and +$50 for Extra-long hair. Services like a Men&#x27;s Haircut and Boogie Curls do not carry a length charge.</p></details><details><summary>How much is a Touch Up?</summary><p>A Touch Up is listed at $75 for 45 minutes when roots are 4 to 5 weeks grown out, and $80 at 6 to 7 weeks. It is root colour without a blow-dry; a blow-dry finish can be added for $20.</p></details><details><summary>Are these prices final?</summary><p>They are Studio 61&#x27;s listed prices on Booksy. Your stylist confirms the final price with you at consultation, before any work begins.</p></details><details><summary>How do I book?</summary><p>Studio 61 takes bookings on Booksy, where you pick your service, day and time. You can also call +1 305-979-7556.</p></details></section>
+<section class="cta-block" aria-labelledby="cta-h">
+<h2 id="cta-h">Ready when you are</h2>
+<p>Use your estimate as a starting point, then let Studio 61 confirm the real details for you.</p>
+<p><a class="btn" href="https://booksy.com/en-us/1524327_studio61byjohnnydiol_hair-salon_15889_miami">Book on Booksy</a><a class="btn-ghost" href="tel:+13059797556">Call +1 305-979-7556</a></p>
+<p class="fact">Prefer to browse first? <a href="../../">See the full Studio 61 site</a>.</p>
+</section>
+
+<footer>
+<p><strong>Studio 61</strong> · 155 Majorca Ave, Coral Gables · <a href="tel:+13059797556">+1 305-979-7556</a></p>
+<p>This free tool runs entirely in your browser. Estimates are planning guides, not quotes.</p>
+</footer>
+</div>
+
+
+<div class="consent-bar" id="consent-bar" role="region" aria-label="Analytics consent" hidden>
+<div class="inner">
+<p>We use privacy-friendly analytics (Cloudflare) to count visits. It loads only if you accept. The tool above works either way.</p>
+<button type="button" class="c-accept" id="consent-yes">Accept analytics</button>
+<button type="button" class="c-decline" id="consent-no">No thanks</button>
+</div>
+</div>
+<script>
+(function () {
+  var KEY = "cf-consent";
+  function loadBeacon() {
+    var s = document.createElement("script");
+    s.type = "module";
+    s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    s.setAttribute("data-cf-beacon", JSON.stringify({ token: "ca46a93820eb41b592f6e5682303e9e7" }));
+    document.body.appendChild(s);
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved === "yes") { loadBeacon(); return; }
+  if (saved === "no") { return; }
+  var bar = document.getElementById("consent-bar");
+  bar.hidden = false;
+  document.getElementById("consent-yes").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "yes"); } catch (e) {}
+    bar.hidden = true;
+    loadBeacon();
+  });
+  document.getElementById("consent-no").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "no"); } catch (e) {}
+    bar.hidden = true;
+  });
+})();
+</script>
+
+
+<script id="tool-js">
+(function () {
+  var D = {"services": [{"name": "Hair Cuts", "price": 95, "mins": 60, "desc": "Cut with blow dry.", "length": true, "includes": ["blowdry"]}, {"name": "Men's Haircut", "price": 50, "mins": 30, "desc": "Hot towel, scissors and/or clippers, plus blow dry.", "length": false, "includes": ["blowdry"]}, {"name": "Balayage", "price": 280, "mins": 125, "desc": "Hand-painted dimension with a gloss finish.", "length": true, "includes": ["gloss"]}, {"name": "Full Color", "price": 120, "mins": 60, "desc": "Roots-to-ends colour.", "length": true, "includes": []}, {"name": "Touch Up", "price": 75, "mins": 45, "desc": "Root colour, no blow-dry. 4 to 5 weeks $75; 6 to 7 weeks $80.", "length": false, "includes": [], "touchup": true}, {"name": "Boogie Curls", "price": 20, "mins": 30, "desc": "Waves only. No wash, no blow-dry.", "length": false, "includes": []}], "lengths": [{"name": "Short (included)", "add": 0}, {"name": "Medium", "add": 15}, {"name": "Long", "add": 30}, {"name": "Extra-long", "add": 50}], "addons": [{"id": "gloss", "name": "Gloss finish", "price": 25}, {"id": "repair", "name": "Deep-repair treatment", "price": 35}, {"id": "blowdry", "name": "Blow-dry finish", "price": 20}]};
+  var svc = document.getElementById("s-service");
+  var len = document.getElementById("s-length");
+  var lenWrap = document.getElementById("s-length-wrap");
+  var tu = document.getElementById("s-touchup");
+  var tuWrap = document.getElementById("s-touchup-wrap");
+  var big = document.getElementById("s-big");
+  var lines = document.getElementById("s-lines");
+  var desc = document.getElementById("s-service-desc");
+  function m(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function line(a, b) {
+    var li = document.createElement("li");
+    var s1 = document.createElement("span"); s1.textContent = a;
+    var s2 = document.createElement("span"); s2.textContent = b;
+    li.appendChild(s1); li.appendChild(s2); lines.appendChild(li);
+  }
+  function calc() {
+    var s = D.services[+svc.value];
+    desc.textContent = s.desc;
+    lenWrap.hidden = !s.length;
+    tuWrap.hidden = !s.touchup;
+    var total = s.touchup ? +tu.value : s.price;
+    lines.textContent = "";
+    line(s.name, m(total));
+    if (s.length) {
+      var L = D.lengths[+len.value];
+      if (L.add) { total += L.add; line("Hair length: " + L.name, "+" + m(L.add)); }
+      else line("Hair length: " + L.name, "included");
+    }
+    D.addons.forEach(function (a) {
+      var box = document.getElementById("a-" + a.id);
+      var included = s.includes.indexOf(a.id) !== -1;
+      box.disabled = included;
+      if (included) { line(a.name, "included in " + s.name); }
+      else if (box.checked) { total += a.price; line(a.name, "+" + m(a.price)); }
+    });
+    var hrs = Math.floor(s.mins / 60), mins = s.mins % 60;
+    line("Chair time", (hrs ? hrs + " hr " : "") + (mins ? mins + " min" : ""));
+    big.textContent = m(total);
+  }
+  svc.addEventListener("change", calc);
+  len.addEventListener("change", calc);
+  tu.addEventListener("change", calc);
+  D.addons.forEach(function (a) {
+    document.getElementById("a-" + a.id).addEventListener("change", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
