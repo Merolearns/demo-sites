@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nail Service Price Calculator in Corona | Nina Nails</title>
+<meta name="description" content="Free nail salon prices tool from Nina Nails in Corona. Runs entirely in your browser. Call +1 951-316-0441.">
+<link rel="canonical" href="https://merolearns.github.io/demo-sites/nina-nails/tools/nail-service-price-calculator/">
+<meta property="og:title" content="Nail Service Price Calculator in Corona | Nina Nails">
+<meta property="og:description" content="Free nail salon prices tool from Nina Nails in Corona. Runs entirely in your browser. Call +1 951-316-0441.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://merolearns.github.io/demo-sites/nina-nails/tools/nail-service-price-calculator/">
+<meta property="og:image" content="https://merolearns.github.io/demo-sites/nina-nails/og.webp">
+<meta name="theme-color" content="#141009">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>:root{--bg:#141009;--bg2:#1E160D;--ink:#F7F1E5;--muted:#B9A98C;--accent:#E8622C;--accent-text:#E8622C;--accent-ink:#141009;--card:#1E160D;--line:rgba(247,241,229,.14);--font-display:'Fraunces',Georgia,serif;--font-body:'Inter',system-ui,sans-serif;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;color-scheme:dark}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0 0 .5rem;overflow-wrap:break-word}
+p{margin:0 0 1rem;overflow-wrap:break-word}
+a{color:var(--accent-text)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:880px;margin:0 auto;padding:0 1.1rem 3.5rem}
+.demo-badge{position:static;display:flex;align-items:center;justify-content:center;gap:.75rem;margin:0;background:var(--card);border-bottom:1px solid var(--line);color:var(--muted);padding:.7rem 1rem;font-size:.78rem;text-align:center}
+.demo-badge button{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:1rem}
+.demo-badge button:active{transform:scale(.96)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{font-family:var(--font-display);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.topbar .call{font-weight:600;text-decoration:none}
+.hero{padding:2.2rem 0 1.2rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:700;color:var(--accent-text);margin:0 0 .6rem}
+.lede{font-size:1.08rem;color:var(--muted);max-width:42rem}
+.privacy{display:flex;gap:.6rem;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;margin:1.2rem 0}
+.privacy svg{flex:0 0 auto;margin-top:.15rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;margin:1.4rem 0}
+.card h2{font-size:1.35rem}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:0 0 1rem}
+legend{font-weight:700;padding:0 .4rem}
+label{display:block;font-weight:600;margin:0 0 .35rem}
+.hint{font-size:.88rem;color:var(--muted);margin:.2rem 0 .6rem}
+select,input[type=number]{width:100%;max-width:100%;padding:.7rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;min-height:48px}
+.choice{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .6rem;border-radius:10px}
+.choice:hover{background:var(--bg2)}
+.choice input{width:22px;height:22px;flex:0 0 auto;margin-top:.15rem;accent-color:var(--accent)}
+.choice .c-name{font-weight:600}
+.choice .c-desc{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.choice .c-price{margin-left:auto;font-weight:700;white-space:nowrap}
+.result{border-top:2px dashed var(--line);margin-top:1.2rem;padding-top:1.1rem}
+.result .r-label{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0}
+.result .r-big{font-family:var(--font-display);font-size:2.2rem;font-weight:700;margin:.15rem 0 .3rem}
+.r-lines{margin:.6rem 0;padding:0;list-style:none}
+.r-lines li{display:flex;justify-content:space-between;gap:1rem;padding:.3rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.disclaimer{font-size:.88rem;color:var(--muted);background:var(--bg2);border-radius:10px;padding:.7rem .9rem;margin-top:.9rem}
+.sample-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--accent-text);color:var(--accent-text);border-radius:999px;padding:.15rem .55rem;margin-bottom:.5rem}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .5rem;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.num,th.num{text-align:right;white-space:nowrap}
+ol.steps{padding-left:1.3rem}
+ol.steps li{margin-bottom:.55rem}
+details{border:1px solid var(--line);border-radius:12px;padding:.4rem 1rem;margin-bottom:.7rem;background:var(--card)}
+summary{font-weight:700;cursor:pointer;padding:.6rem 0;min-height:44px}
+details p{color:var(--muted)}
+.cta-block{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:1.6rem;margin:1.6rem 0;text-align:center}
+.cta-block h2{font-size:1.4rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;min-height:52px;font-size:1.02rem;transition:transform .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-ghost{display:inline-block;border:2px solid var(--accent-text);color:var(--accent-text);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;min-height:52px;margin-left:.5rem;transition:transform .15s ease}
+.btn-ghost:active{transform:scale(.97)}
+.fact{font-size:.95rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;color:var(--muted);font-size:.9rem}
+.consent-bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:1rem;z-index:40}
+.consent-bar .inner{max-width:880px;margin:0 auto;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.consent-bar p{margin:0;flex:1 1 280px;font-size:.92rem}
+.consent-bar button{min-height:48px;padding:.7rem 1.3rem;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.consent-bar button:active{transform:scale(.97)}
+.c-accept{background:var(--accent);color:var(--accent-ink);border:0}
+.c-decline{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:.6rem;margin:.4rem 0 0 2rem}
+.qty input{width:84px}
+@media (max-width:560px){.result .r-big{font-size:1.8rem}.btn-ghost{margin-left:0;margin-top:.6rem}.card{padding:1.1rem}.choice .c-price{font-size:.92rem}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a gel manicure cost in Corona?", "acceptedAnswer": {"@type": "Answer", "text": "At Nina Nails a Gel Mani is listed at $40, and a regular Manicure is $18. A Gel Repolish over an existing set is $30."}}, {"@type": "Question", "name": "What does a + price mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is a starting price on HeyGoldie. Full Set Acrylics start at $60+, an Acrylic Full Set at $50+ and a Pink/white Full Set at $60+. Length and design choices can change the final price, which your nail tech confirms at your visit."}}, {"@type": "Question", "name": "How much is a mani/pedi?", "acceptedAnswer": {"@type": "Answer", "text": "A combined Mani/pedi is listed at $50. On their own, a Pedicure is $30, a Gel pedicure is $55 and a Spa pedicure is $45."}}, {"@type": "Question", "name": "Can I get one broken nail fixed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A Nail fix is listed at $5 per nail. Set the number of nails in the calculator to see the total."}}, {"@type": "Question", "name": "How do I book?", "acceptedAnswer": {"@type": "Answer", "text": "Nina Nails takes bookings on HeyGoldie. You can also text or call +1 951-316-0441."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Nail Service Price Calculator in Corona", "url": "https://merolearns.github.io/demo-sites/nina-nails/tools/nail-service-price-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Nina Nails", "telephone": "+19513160441", "address": "617 N Main St #E1, Corona"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nina Nails", "item": "https://merolearns.github.io/demo-sites/nina-nails/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://merolearns.github.io/demo-sites/nina-nails/"}, {"@type": "ListItem", "position": 3, "name": "Nail Service Price Calculator in Corona", "item": "https://merolearns.github.io/demo-sites/nina-nails/tools/nail-service-price-calculator/"}]}</script>
+</head>
+<body>
+
+<div class="demo-badge" role="note">Demo concept — not affiliated with Nina Nails<button type="button" aria-label="Dismiss demo notice" onclick="this.parentElement.remove()">&times;</button></div>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="../../">Nina Nails</a>
+<a class="call" href="tel:+19513160441">Call +1 951-316-0441</a>
+</header>
+<section class="hero">
+<p class="eyebrow">Free tool · Nail Salon in Corona</p>
+<h1>Nail Service Price Calculator in Corona</h1>
+<p class="lede">Tick the services you want and see the total from Nina Nails&#x27; listed prices. Prices with a + are starting prices, so your total shows as a from-price when one is included.</p>
+<p class="fact">Rated 4.8 from 326 reviews on Google.</p>
+<div class="privacy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p style="margin:0"><strong>Private by design.</strong> This tool runs entirely in your browser. Nothing you enter leaves your device, and there is no sign-up.</p></div>
+</section>
+
+<section class="card" aria-labelledby="tool-h">
+<h2 id="tool-h">Pick your services</h2>
+<p class="hint">Prices as listed by Nina Nails on HeyGoldie. Prices marked + are starting prices; your nail tech confirms the details at your visit.</p>
+<fieldset><legend>Services</legend><div class="choice"><input type="checkbox" id="n-svc-0" value="0"><label for="n-svc-0" style="margin:0"><span class="c-name">Manicure</span><span class="c-desc">Shaped, tidied and polished.</span></label><span class="c-price">$18</span></div><div class="choice"><input type="checkbox" id="n-svc-1" value="1"><label for="n-svc-1" style="margin:0"><span class="c-name">Gel Mani</span><span class="c-desc">Gel colour, cured under the lamp.</span></label><span class="c-price">$40</span></div><div class="choice"><input type="checkbox" id="n-svc-2" value="2"><label for="n-svc-2" style="margin:0"><span class="c-name">Gel Repolish</span><span class="c-desc">Fresh gel colour over your existing set.</span></label><span class="c-price">$30</span></div><div class="choice"><input type="checkbox" id="n-svc-3" value="3"><label for="n-svc-3" style="margin:0"><span class="c-name">Full Set Acrylics</span><span class="c-desc">Full-length acrylics, shaped to the length you want.</span></label><span class="c-price">$60+</span></div><div class="choice"><input type="checkbox" id="n-svc-4" value="4"><label for="n-svc-4" style="margin:0"><span class="c-name">Acrylic fill</span><span class="c-desc">Fills regrowth and refreshes your acrylic set.</span></label><span class="c-price">$50</span></div><div class="choice"><input type="checkbox" id="n-svc-5" value="5"><label for="n-svc-5" style="margin:0"><span class="c-name">Builder gel full set</span><span class="c-desc">Builder gel for strength and length, without acrylic.</span></label><span class="c-price">$50</span></div><div class="choice"><input type="checkbox" id="n-svc-6" value="6"><label for="n-svc-6" style="margin:0"><span class="c-name">Acrylic Full Set</span><span class="c-desc">A full acrylic set, shaped and finished.</span></label><span class="c-price">$50+</span></div><div class="choice"><input type="checkbox" id="n-svc-7" value="7"><label for="n-svc-7" style="margin:0"><span class="c-name">Pink/white Full Set</span><span class="c-desc">The classic pink-and-white look in a full set.</span></label><span class="c-price">$60+</span></div><div class="choice"><input type="checkbox" id="n-svc-8" value="8"><label for="n-svc-8" style="margin:0"><span class="c-name">Nail fix</span><span class="c-desc">One broken or chipped nail put right, per nail.</span></label><span class="c-price">$5</span></div><div class="qty"><label for="n-qty-8">Nails to fix</label><input type="number" id="n-qty-8" min="1" max="10" value="1" inputmode="numeric"></div><div class="choice"><input type="checkbox" id="n-svc-9" value="9"><label for="n-svc-9" style="margin:0"><span class="c-name">Mani/pedi</span><span class="c-desc">Hands and feet together in one visit.</span></label><span class="c-price">$50</span></div><div class="choice"><input type="checkbox" id="n-svc-10" value="10"><label for="n-svc-10" style="margin:0"><span class="c-name">Pedicure</span><span class="c-desc">Soak, shaping and polish.</span></label><span class="c-price">$30</span></div><div class="choice"><input type="checkbox" id="n-svc-11" value="11"><label for="n-svc-11" style="margin:0"><span class="c-name">Gel pedicure</span><span class="c-desc">Gel colour on toes, cured to last.</span></label><span class="c-price">$55</span></div><div class="choice"><input type="checkbox" id="n-svc-12" value="12"><label for="n-svc-12" style="margin:0"><span class="c-name">Spa pedicure</span><span class="c-desc">A longer, more relaxing pedicure.</span></label><span class="c-price">$45</span></div><div class="choice"><input type="checkbox" id="n-svc-13" value="13"><label for="n-svc-13" style="margin:0"><span class="c-name">Waxing</span><span class="c-desc">Quick waxing for brows, lip or chin.</span></label><span class="c-price">$10+</span></div></fieldset>
+<div class="result" aria-live="polite">
+<p class="r-label">Your total</p>
+<p class="r-big" id="n-big">—</p>
+<ul class="r-lines" id="n-lines"></ul>
+<p class="disclaimer">Total from Nina Nails&#x27; listed prices on HeyGoldie. Services marked + are starting prices; your nail tech confirms the final price at your visit.</p>
+</div>
+</section>
+<section class="card" aria-labelledby="howto-h"><h2 id="howto-h">How to use this tool</h2><ol class="steps"><li>Tick each service you want, for hands, feet or both.</li><li>If you need a Nail fix, set how many nails need repair.</li><li>Read the total. If any ticked service has a + price, the total is a starting point and your tech confirms the final price at your visit.</li><li>Book the same services on HeyGoldie, or text Nina Nails to book.</li></ol></section>
+<section class="card" aria-labelledby="prices-h">
+<h2 id="prices-h">Nina Nails listed prices</h2>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>Details</th><th class="num">Listed price</th></tr></thead>
+<tbody><tr><td>Manicure</td><td>Shaped, tidied and polished.</td><td class='num'>$18</td></tr><tr><td>Gel Mani</td><td>Gel colour, cured under the lamp.</td><td class='num'>$40</td></tr><tr><td>Gel Repolish</td><td>Fresh gel colour over your existing set.</td><td class='num'>$30</td></tr><tr><td>Full Set Acrylics</td><td>Full-length acrylics, shaped to the length you want.</td><td class='num'>$60+</td></tr><tr><td>Acrylic fill</td><td>Fills regrowth and refreshes your acrylic set.</td><td class='num'>$50</td></tr><tr><td>Builder gel full set</td><td>Builder gel for strength and length, without acrylic.</td><td class='num'>$50</td></tr><tr><td>Acrylic Full Set</td><td>A full acrylic set, shaped and finished.</td><td class='num'>$50+</td></tr><tr><td>Pink/white Full Set</td><td>The classic pink-and-white look in a full set.</td><td class='num'>$60+</td></tr><tr><td>Nail fix</td><td>One broken or chipped nail put right, per nail.</td><td class='num'>$5</td></tr><tr><td>Mani/pedi</td><td>Hands and feet together in one visit.</td><td class='num'>$50</td></tr><tr><td>Pedicure</td><td>Soak, shaping and polish.</td><td class='num'>$30</td></tr><tr><td>Gel pedicure</td><td>Gel colour on toes, cured to last.</td><td class='num'>$55</td></tr><tr><td>Spa pedicure</td><td>A longer, more relaxing pedicure.</td><td class='num'>$45</td></tr><tr><td>Waxing</td><td>Quick waxing for brows, lip or chin.</td><td class='num'>$10+</td></tr></tbody></table></div>
+<p class="hint">Prices with a + are starting prices on HeyGoldie.</p>
+</section>
+<section class="card" aria-labelledby="more-h"><h2 id="more-h">More from Nina Nails</h2><ul class="r-lines" style="border:0"><li>Manicure</li><li>Gel Mani</li><li>Full Set Acrylics</li><li>Mani/pedi</li><li>Pedicure</li><li>Gel pedicure</li></ul><p class="hint">See the full service list on the <a href="../../">Nina Nails home page</a>, or call <a href="tel:+19513160441">+1 951-316-0441</a>.</p></section>
+<section aria-labelledby="faq-h"><h2 id="faq-h" style="margin:1.6rem 0 .8rem">Questions, answered</h2><details><summary>How much does a gel manicure cost in Corona?</summary><p>At Nina Nails a Gel Mani is listed at $40, and a regular Manicure is $18. A Gel Repolish over an existing set is $30.</p></details><details><summary>What does a + price mean?</summary><p>It is a starting price on HeyGoldie. Full Set Acrylics start at $60+, an Acrylic Full Set at $50+ and a Pink/white Full Set at $60+. Length and design choices can change the final price, which your nail tech confirms at your visit.</p></details><details><summary>How much is a mani/pedi?</summary><p>A combined Mani/pedi is listed at $50. On their own, a Pedicure is $30, a Gel pedicure is $55 and a Spa pedicure is $45.</p></details><details><summary>Can I get one broken nail fixed?</summary><p>Yes. A Nail fix is listed at $5 per nail. Set the number of nails in the calculator to see the total.</p></details><details><summary>How do I book?</summary><p>Nina Nails takes bookings on HeyGoldie. You can also text or call +1 951-316-0441.</p></details></section>
+<section class="cta-block" aria-labelledby="cta-h">
+<h2 id="cta-h">Ready when you are</h2>
+<p>Use your estimate as a starting point, then let Nina Nails confirm the real details for you.</p>
+<p><a class="btn" href="https://book.heygoldie.com/Nails-Nina-s/checkout">Book on HeyGoldie</a><a class="btn-ghost" href="tel:+19513160441">Call +1 951-316-0441</a></p>
+<p class="fact">Prefer to browse first? <a href="../../">See the full Nina Nails site</a>.</p>
+</section>
+
+<footer>
+<p><strong>Nina Nails</strong> · 617 N Main St #E1, Corona · <a href="tel:+19513160441">+1 951-316-0441</a></p>
+<p>This free tool runs entirely in your browser. Estimates are planning guides, not quotes.</p>
+</footer>
+</div>
+
+
+<div class="consent-bar" id="consent-bar" role="region" aria-label="Analytics consent" hidden>
+<div class="inner">
+<p>We use privacy-friendly analytics (Cloudflare) to count visits. It loads only if you accept. The tool above works either way.</p>
+<button type="button" class="c-accept" id="consent-yes">Accept analytics</button>
+<button type="button" class="c-decline" id="consent-no">No thanks</button>
+</div>
+</div>
+<script>
+(function () {
+  var KEY = "cf-consent";
+  function loadBeacon() {
+    var s = document.createElement("script");
+    s.type = "module";
+    s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    s.setAttribute("data-cf-beacon", JSON.stringify({ token: "ca46a93820eb41b592f6e5682303e9e7" }));
+    document.body.appendChild(s);
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved === "yes") { loadBeacon(); return; }
+  if (saved === "no") { return; }
+  var bar = document.getElementById("consent-bar");
+  bar.hidden = false;
+  document.getElementById("consent-yes").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "yes"); } catch (e) {}
+    bar.hidden = true;
+    loadBeacon();
+  });
+  document.getElementById("consent-no").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "no"); } catch (e) {}
+    bar.hidden = true;
+  });
+})();
+</script>
+
+
+<script id="tool-js">
+(function () {
+  var D = {"services": [{"name": "Manicure", "price": 18, "plus": false, "desc": "Shaped, tidied and polished."}, {"name": "Gel Mani", "price": 40, "plus": false, "desc": "Gel colour, cured under the lamp."}, {"name": "Gel Repolish", "price": 30, "plus": false, "desc": "Fresh gel colour over your existing set."}, {"name": "Full Set Acrylics", "price": 60, "plus": true, "desc": "Full-length acrylics, shaped to the length you want."}, {"name": "Acrylic fill", "price": 50, "plus": false, "desc": "Fills regrowth and refreshes your acrylic set."}, {"name": "Builder gel full set", "price": 50, "plus": false, "desc": "Builder gel for strength and length, without acrylic."}, {"name": "Acrylic Full Set", "price": 50, "plus": true, "desc": "A full acrylic set, shaped and finished."}, {"name": "Pink/white Full Set", "price": 60, "plus": true, "desc": "The classic pink-and-white look in a full set."}, {"name": "Nail fix", "price": 5, "plus": false, "qty": true, "desc": "One broken or chipped nail put right, per nail."}, {"name": "Mani/pedi", "price": 50, "plus": false, "desc": "Hands and feet together in one visit."}, {"name": "Pedicure", "price": 30, "plus": false, "desc": "Soak, shaping and polish."}, {"name": "Gel pedicure", "price": 55, "plus": false, "desc": "Gel colour on toes, cured to last."}, {"name": "Spa pedicure", "price": 45, "plus": false, "desc": "A longer, more relaxing pedicure."}, {"name": "Waxing", "price": 10, "plus": true, "desc": "Quick waxing for brows, lip or chin."}]};
+  var big = document.getElementById("n-big");
+  var lines = document.getElementById("n-lines");
+  function m(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function line(a, b) {
+    var li = document.createElement("li");
+    var s1 = document.createElement("span"); s1.textContent = a;
+    var s2 = document.createElement("span"); s2.textContent = b;
+    li.appendChild(s1); li.appendChild(s2); lines.appendChild(li);
+  }
+  function calc() {
+    var total = 0, fromPrice = false, picked = 0;
+    lines.textContent = "";
+    D.services.forEach(function (s, i) {
+      var box = document.getElementById("n-svc-" + i);
+      if (!box.checked) return;
+      picked++;
+      var qty = 1;
+      if (s.qty) {
+        var q = document.getElementById("n-qty-" + i);
+        qty = Math.max(1, Math.min(10, parseInt(q.value, 10) || 1));
+      }
+      var cost = s.price * qty;
+      total += cost;
+      if (s.plus) fromPrice = true;
+      line(s.name + (qty > 1 ? " x" + qty : ""), m(cost) + (s.plus ? "+" : ""));
+    });
+    if (!picked) {
+      big.textContent = "Pick a service";
+      line("Nothing ticked yet", "—");
+      return;
+    }
+    big.textContent = (fromPrice ? "from " : "") + m(total);
+    if (fromPrice) line("Starting prices included", "final price confirmed at your visit");
+  }
+  D.services.forEach(function (s, i) {
+    document.getElementById("n-svc-" + i).addEventListener("change", calc);
+    if (s.qty) document.getElementById("n-qty-" + i).addEventListener("input", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
