@@ -1,0 +1,34 @@
+{
+ "business": "Studio 61",
+ "slug": "studio-61",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "listed",
+ "pricing_source": "Booksy",
+ "primary_services": [
+  {
+   "service": "Hair Cuts",
+   "tool": "tools/hair-service-price-calculator/index.html"
+  },
+  {
+   "service": "Balayage",
+   "tool": "tools/hair-service-price-calculator/index.html"
+  },
+  {
+   "service": "Full Color",
+   "tool": "tools/hair-service-price-calculator/index.html"
+  },
+  {
+   "service": "Men's Haircut",
+   "tool": "tools/hair-service-price-calculator/index.html"
+  },
+  {
+   "service": "Touch Up",
+   "tool": "tools/hair-service-price-calculator/index.html"
+  },
+  {
+   "service": "Boogie Curls",
+   "tool": "tools/hair-service-price-calculator/index.html"
+  }
+ ]
+}
