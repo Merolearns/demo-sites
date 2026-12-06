@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dog Grooming Cost Estimator in Orange | Muddy Paws OC</title>
+<meta name="description" content="Free dog grooming cost tool from Muddy Paws OC in Orange. Runs entirely in your browser. Call +1 714-602-7319.">
+<link rel="canonical" href="https://merolearns.github.io/demo-sites/muddy-paws-oc/tools/dog-grooming-cost-estimator/">
+<meta property="og:title" content="Dog Grooming Cost Estimator in Orange | Muddy Paws OC">
+<meta property="og:description" content="Free dog grooming cost tool from Muddy Paws OC in Orange. Runs entirely in your browser. Call +1 714-602-7319.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://merolearns.github.io/demo-sites/muddy-paws-oc/tools/dog-grooming-cost-estimator/">
+<meta property="og:image" content="https://merolearns.github.io/demo-sites/muddy-paws-oc/og.webp">
+<meta name="theme-color" content="#2E7FB8">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>:root{--bg:#FAF7F0;--bg2:#F3ECDF;--ink:#141310;--muted:#6E675C;--accent:#E4572E;--accent-text:#B93A18;--accent-ink:#141310;--card:#FFFFFF;--line:#E4D9C6;--font-display:'Space Grotesk',system-ui,sans-serif;--font-body:'Inter',system-ui,sans-serif;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;color-scheme:light}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0 0 .5rem;overflow-wrap:break-word}
+p{margin:0 0 1rem;overflow-wrap:break-word}
+a{color:var(--accent-text)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:880px;margin:0 auto;padding:0 1.1rem 3.5rem}
+.demo-badge{position:static;display:flex;align-items:center;justify-content:center;gap:.75rem;margin:0;background:var(--card);border-bottom:1px solid var(--line);color:var(--muted);padding:.7rem 1rem;font-size:.78rem;text-align:center}
+.demo-badge button{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:1rem}
+.demo-badge button:active{transform:scale(.96)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{font-family:var(--font-display);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.topbar .call{font-weight:600;text-decoration:none}
+.hero{padding:2.2rem 0 1.2rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:700;color:var(--accent-text);margin:0 0 .6rem}
+.lede{font-size:1.08rem;color:var(--muted);max-width:42rem}
+.privacy{display:flex;gap:.6rem;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;margin:1.2rem 0}
+.privacy svg{flex:0 0 auto;margin-top:.15rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;margin:1.4rem 0}
+.card h2{font-size:1.35rem}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:0 0 1rem}
+legend{font-weight:700;padding:0 .4rem}
+label{display:block;font-weight:600;margin:0 0 .35rem}
+.hint{font-size:.88rem;color:var(--muted);margin:.2rem 0 .6rem}
+select,input[type=number]{width:100%;max-width:100%;padding:.7rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;min-height:48px}
+.choice{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .6rem;border-radius:10px}
+.choice:hover{background:var(--bg2)}
+.choice input{width:22px;height:22px;flex:0 0 auto;margin-top:.15rem;accent-color:var(--accent)}
+.choice .c-name{font-weight:600}
+.choice .c-desc{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.choice .c-price{margin-left:auto;font-weight:700;white-space:nowrap}
+.result{border-top:2px dashed var(--line);margin-top:1.2rem;padding-top:1.1rem}
+.result .r-label{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0}
+.result .r-big{font-family:var(--font-display);font-size:2.2rem;font-weight:700;margin:.15rem 0 .3rem}
+.r-lines{margin:.6rem 0;padding:0;list-style:none}
+.r-lines li{display:flex;justify-content:space-between;gap:1rem;padding:.3rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.disclaimer{font-size:.88rem;color:var(--muted);background:var(--bg2);border-radius:10px;padding:.7rem .9rem;margin-top:.9rem}
+.sample-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--accent-text);color:var(--accent-text);border-radius:999px;padding:.15rem .55rem;margin-bottom:.5rem}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .5rem;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.num,th.num{text-align:right;white-space:nowrap}
+ol.steps{padding-left:1.3rem}
+ol.steps li{margin-bottom:.55rem}
+details{border:1px solid var(--line);border-radius:12px;padding:.4rem 1rem;margin-bottom:.7rem;background:var(--card)}
+summary{font-weight:700;cursor:pointer;padding:.6rem 0;min-height:44px}
+details p{color:var(--muted)}
+.cta-block{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:1.6rem;margin:1.6rem 0;text-align:center}
+.cta-block h2{font-size:1.4rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;min-height:52px;font-size:1.02rem;transition:transform .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-ghost{display:inline-block;border:2px solid var(--accent-text);color:var(--accent-text);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;min-height:52px;margin-left:.5rem;transition:transform .15s ease}
+.btn-ghost:active{transform:scale(.97)}
+.fact{font-size:.95rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.4rem 0 2rem;color:var(--muted);font-size:.9rem}
+.consent-bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:1rem;z-index:40}
+.consent-bar .inner{max-width:880px;margin:0 auto;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.consent-bar p{margin:0;flex:1 1 280px;font-size:.92rem}
+.consent-bar button{min-height:48px;padding:.7rem 1.3rem;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.consent-bar button:active{transform:scale(.97)}
+.c-accept{background:var(--accent);color:var(--accent-ink);border:0}
+.c-decline{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:.6rem;margin:.4rem 0 0 2rem}
+.qty input{width:84px}
+@media (max-width:560px){.result .r-big{font-size:1.8rem}.btn-ghost{margin-left:0;margin-top:.6rem}.card{padding:1.1rem}.choice .c-price{font-size:.92rem}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does dog grooming cost in Orange?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on size, coat and service. On this demo concept the sample starting prices run from $20 for a Nail Trim to $65 for a Full Groom, and larger dogs and heavier coats take longer, so they cost more. Muddy Paws OC confirms the real price for your dog before any work begins. Call +1 714-602-7319."}}, {"@type": "Question", "name": "What makes one groom cost more than another?", "acceptedAnswer": {"@type": "Answer", "text": "Time. A large dog with a long double coat takes much longer to bath, dry and brush than a small short-haired dog. Matting and heavy shedding add time too, which is why the estimator asks about coat condition."}}, {"@type": "Question", "name": "How long will the groom take?", "acceptedAnswer": {"@type": "Answer", "text": "The estimator shows a time guide per service: about 20 minutes for a Nail Trim, about an hour for Bath & Brush, about 1.5 hours for a De-shedding Treatment and about 2 hours for a Full Groom. Bigger dogs and heavier coats run longer."}}, {"@type": "Question", "name": "What if my dog's coat is matted?", "acceptedAnswer": {"@type": "Answer", "text": "Matting changes how a groom should be done, and comfort comes first. Call +1 714-602-7319 and describe the coat before you book, so the groomer can advise on the kindest option for your dog."}}, {"@type": "Question", "name": "Is this estimator a quote?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a planning estimate using sample pricing for this demo concept. The real price depends on your dog and is confirmed by Muddy Paws OC before any work begins."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dog Grooming Cost Estimator in Orange", "url": "https://merolearns.github.io/demo-sites/muddy-paws-oc/tools/dog-grooming-cost-estimator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Muddy Paws OC", "telephone": "+17146027319", "address": "1330 N Glassell St #L, Orange"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muddy Paws OC", "item": "https://merolearns.github.io/demo-sites/muddy-paws-oc/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://merolearns.github.io/demo-sites/muddy-paws-oc/"}, {"@type": "ListItem", "position": 3, "name": "Dog Grooming Cost Estimator in Orange", "item": "https://merolearns.github.io/demo-sites/muddy-paws-oc/tools/dog-grooming-cost-estimator/"}]}</script>
+</head>
+<body>
+
+<div class="demo-badge" role="note">Demo concept — not affiliated with Muddy Paws OC<button type="button" aria-label="Dismiss demo notice" onclick="this.parentElement.remove()">&times;</button></div>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="../../">Muddy Paws OC</a>
+<a class="call" href="tel:+17146027319">Call +1 714-602-7319</a>
+</header>
+<section class="hero">
+<p class="eyebrow">Free tool · Pet Groomer in Orange</p>
+<h1>Dog Grooming Cost Estimator in Orange</h1>
+<p class="lede">Pick your dog&#x27;s size, coat and the service you have in mind. You get a price range and a time estimate in seconds, then Muddy Paws OC confirms the real price before any work begins.</p>
+<p class="fact">Rated 4.7 from 154 reviews on Google.</p>
+<div class="privacy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p style="margin:0"><strong>Private by design.</strong> This tool runs entirely in your browser. Nothing you enter leaves your device, and there is no sign-up.</p></div>
+</section>
+
+<section class="card" aria-labelledby="tool-h">
+<span class="sample-tag">Sample pricing</span>
+<h2 id="tool-h">Estimate your groom</h2>
+<p class="hint">Sample pricing for this demo concept. Muddy Paws OC confirms the real price before any work begins.</p>
+<label for="g-service">Service</label>
+<select id="g-service"><option value="0">Nail Trim (from $20)</option><option value="1">Bath &amp; Brush (from $40)</option><option value="2">De-shedding Treatment (from $55)</option><option value="3">Full Groom (from $65)</option></select>
+<p class="hint" id="g-service-desc"></p>
+<label for="g-size">Dog size</label>
+<select id="g-size"><option value="0">Small (under 25 lb)</option><option value="1">Medium (25 to 50 lb)</option><option value="2">Large (50 to 90 lb)</option><option value="3">XL (over 90 lb)</option></select>
+<label for="g-coat">Coat condition</label>
+<select id="g-coat"><option value="0">Short and smooth</option><option value="1">Medium coat</option><option value="2">Long or double coat</option><option value="3">Matted or heavy shedding</option></select>
+<div class="result" aria-live="polite">
+<p class="r-label">Estimated price range</p>
+<p class="r-big" id="g-big">—</p>
+<ul class="r-lines" id="g-lines"></ul>
+<p class="disclaimer">Estimate only, using sample pricing for this demo concept. Muddy Paws OC confirms the real price for your dog before any work begins.</p>
+</div>
+</section>
+<section class="card" aria-labelledby="howto-h"><h2 id="howto-h">How to use this tool</h2><ol class="steps"><li>Choose the service: Nail Trim, Bath &amp; Brush, De-shedding Treatment or Full Groom.</li><li>Pick the size closest to your dog&#x27;s weight.</li><li>Pick the coat condition that sounds most like your dog today.</li><li>Read the estimated range, then call or book so the groomer can confirm the real price for your dog.</li></ol></section>
+<section class="card" aria-labelledby="prices-h">
+<h2 id="prices-h">Services and sample starting prices</h2>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>What it includes</th><th class="num">Sample price</th><th class="num">Time guide</th></tr></thead>
+<tbody><tr><td>Nail Trim</td><td>Quick, careful nail trim.</td><td class='num'>from $20</td><td class='num'>about 20 min</td></tr><tr><td>Bath &amp; Brush</td><td>Warm bath, blow-dry and a thorough brush-out.</td><td class='num'>from $40</td><td class='num'>about 60 min</td></tr><tr><td>De-shedding Treatment</td><td>Undercoat removal that cuts shedding at home.</td><td class='num'>from $55</td><td class='num'>about 90 min</td></tr><tr><td>Full Groom</td><td>Bath, haircut, nail trim and ear cleaning.</td><td class='num'>from $65</td><td class='num'>about 120 min</td></tr></tbody></table></div>
+<p class="hint">Larger dogs and heavier coats take longer, so the estimator scales these starting prices by size and coat. Sample pricing for this demo concept.</p>
+</section>
+<section class="card" aria-labelledby="more-h"><h2 id="more-h">More from Muddy Paws OC</h2><ul class="r-lines" style="border:0"><li>Full Groom</li><li>Bath &amp; Brush</li><li>De-shedding Treatment</li><li>Nail Trim</li></ul><p class="hint">See the full service list on the <a href="../../">Muddy Paws OC home page</a>, or call <a href="tel:+17146027319">+1 714-602-7319</a>.</p></section>
+<section aria-labelledby="faq-h"><h2 id="faq-h" style="margin:1.6rem 0 .8rem">Questions, answered</h2><details><summary>How much does dog grooming cost in Orange?</summary><p>It depends on size, coat and service. On this demo concept the sample starting prices run from $20 for a Nail Trim to $65 for a Full Groom, and larger dogs and heavier coats take longer, so they cost more. Muddy Paws OC confirms the real price for your dog before any work begins. Call +1 714-602-7319.</p></details><details><summary>What makes one groom cost more than another?</summary><p>Time. A large dog with a long double coat takes much longer to bath, dry and brush than a small short-haired dog. Matting and heavy shedding add time too, which is why the estimator asks about coat condition.</p></details><details><summary>How long will the groom take?</summary><p>The estimator shows a time guide per service: about 20 minutes for a Nail Trim, about an hour for Bath &amp; Brush, about 1.5 hours for a De-shedding Treatment and about 2 hours for a Full Groom. Bigger dogs and heavier coats run longer.</p></details><details><summary>What if my dog&#x27;s coat is matted?</summary><p>Matting changes how a groom should be done, and comfort comes first. Call +1 714-602-7319 and describe the coat before you book, so the groomer can advise on the kindest option for your dog.</p></details><details><summary>Is this estimator a quote?</summary><p>No. It is a planning estimate using sample pricing for this demo concept. The real price depends on your dog and is confirmed by Muddy Paws OC before any work begins.</p></details></section>
+<section class="cta-block" aria-labelledby="cta-h">
+<h2 id="cta-h">Ready when you are</h2>
+<p>Use your estimate as a starting point, then let Muddy Paws OC confirm the real details for you.</p>
+<p><a class="btn" href="../../#booking">Book a groom</a><a class="btn-ghost" href="tel:+17146027319">Call +1 714-602-7319</a></p>
+<p class="fact">Prefer to browse first? <a href="../../">See the full Muddy Paws OC site</a>.</p>
+</section>
+
+<footer>
+<p><strong>Muddy Paws OC</strong> · 1330 N Glassell St #L, Orange · <a href="tel:+17146027319">+1 714-602-7319</a></p>
+<p>This free tool runs entirely in your browser. Estimates are planning guides, not quotes.</p>
+</footer>
+</div>
+
+
+<div class="consent-bar" id="consent-bar" role="region" aria-label="Analytics consent" hidden>
+<div class="inner">
+<p>We use privacy-friendly analytics (Cloudflare) to count visits. It loads only if you accept. The tool above works either way.</p>
+<button type="button" class="c-accept" id="consent-yes">Accept analytics</button>
+<button type="button" class="c-decline" id="consent-no">No thanks</button>
+</div>
+</div>
+<script>
+(function () {
+  var KEY = "cf-consent";
+  function loadBeacon() {
+    var s = document.createElement("script");
+    s.type = "module";
+    s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    s.setAttribute("data-cf-beacon", JSON.stringify({ token: "ca46a93820eb41b592f6e5682303e9e7" }));
+    document.body.appendChild(s);
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved === "yes") { loadBeacon(); return; }
+  if (saved === "no") { return; }
+  var bar = document.getElementById("consent-bar");
+  bar.hidden = false;
+  document.getElementById("consent-yes").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "yes"); } catch (e) {}
+    bar.hidden = true;
+    loadBeacon();
+  });
+  document.getElementById("consent-no").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, "no"); } catch (e) {}
+    bar.hidden = true;
+  });
+})();
+</script>
+
+
+<script id="tool-js">
+(function () {
+  var D = {"services": [{"name": "Nail Trim", "from": 20, "mins": 20, "desc": "Quick, careful nail trim."}, {"name": "Bath & Brush", "from": 40, "mins": 60, "desc": "Warm bath, blow-dry and a thorough brush-out."}, {"name": "De-shedding Treatment", "from": 55, "mins": 90, "desc": "Undercoat removal that cuts shedding at home."}, {"name": "Full Groom", "from": 65, "mins": 120, "desc": "Bath, haircut, nail trim and ear cleaning."}], "sizes": [{"name": "Small (under 25 lb)", "mult": 1.0}, {"name": "Medium (25 to 50 lb)", "mult": 1.25}, {"name": "Large (50 to 90 lb)", "mult": 1.5}, {"name": "XL (over 90 lb)", "mult": 1.85}], "coats": [{"name": "Short and smooth", "add": 0.0}, {"name": "Medium coat", "add": 0.1}, {"name": "Long or double coat", "add": 0.25}, {"name": "Matted or heavy shedding", "add": 0.4}]};
+  var svc = document.getElementById("g-service");
+  var size = document.getElementById("g-size");
+  var coat = document.getElementById("g-coat");
+  var big = document.getElementById("g-big");
+  var lines = document.getElementById("g-lines");
+  var desc = document.getElementById("g-service-desc");
+  function m(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function r5(n) { return Math.round(n / 5) * 5; }
+  function line(a, b) {
+    var li = document.createElement("li");
+    var s1 = document.createElement("span"); s1.textContent = a;
+    var s2 = document.createElement("span"); s2.textContent = b;
+    li.appendChild(s1); li.appendChild(s2); lines.appendChild(li);
+  }
+  function calc() {
+    var s = D.services[+svc.value], z = D.sizes[+size.value], c = D.coats[+coat.value];
+    desc.textContent = s.desc;
+    var base = s.from * z.mult * (1 + c.add);
+    var lo = r5(base), hi = r5(base * 1.2);
+    var mins = Math.round(s.mins * z.mult * (1 + c.add * 0.7));
+    big.textContent = m(lo) + " to " + m(hi);
+    lines.textContent = "";
+    line(s.name + " (sample starting price)", m(s.from));
+    line("Size: " + z.name, "x" + z.mult.toFixed(2));
+    line("Coat: " + c.name, c.add ? "+" + Math.round(c.add * 100) + "%" : "included");
+    var hrs = Math.floor(mins / 60), rem = mins % 60;
+    line("Time guide", "about " + (hrs ? hrs + " hr " : "") + (rem ? rem + " min" : ""));
+  }
+  [svc, size, coat].forEach(function (el) { el.addEventListener("change", calc); });
+  calc();
+})();
+</script>
+</body>
+</html>
