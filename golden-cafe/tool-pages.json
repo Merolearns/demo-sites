@@ -1,0 +1,26 @@
+{
+ "business": "Golden Cafe",
+ "slug": "golden-cafe",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Catering & events",
+   "tool": "tools/catering-party-planner/index.html"
+  },
+  {
+   "service": "Espresso & Drinks",
+   "tool": "tools/catering-party-planner/index.html"
+  },
+  {
+   "service": "Bakery & Breakfast",
+   "tool": "tools/catering-party-planner/index.html"
+  },
+  {
+   "service": "Desserts",
+   "tool": "tools/catering-party-planner/index.html"
+  }
+ ]
+}
