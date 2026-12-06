@@ -1,0 +1,26 @@
+{
+ "business": "Kendall Roof Masters",
+ "slug": "kendall-roof-masters",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Full roof replacement",
+   "tool": "tools/roof-replacement-cost-estimator/index.html"
+  },
+  {
+   "service": "Roof repair & leak fixes",
+   "tool": "tools/roof-replacement-cost-estimator/index.html"
+  },
+  {
+   "service": "Roof inspections & reports",
+   "tool": "tools/roof-replacement-cost-estimator/index.html"
+  },
+  {
+   "service": "Gutter installation",
+   "tool": "tools/roof-replacement-cost-estimator/index.html"
+  }
+ ]
+}
