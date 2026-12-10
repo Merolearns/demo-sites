@@ -1,0 +1,34 @@
+{
+ "business": "CA Preferred Services Inc",
+ "slug": "ca-preferred-services-inc",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Drywall repair & paint touch-ups",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Doors, locks & hardware",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Light fixtures & ceiling fans",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Carpentry, trim & shelving",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Tile, grout & caulking",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Punch-list & small repairs",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  }
+ ]
+}
