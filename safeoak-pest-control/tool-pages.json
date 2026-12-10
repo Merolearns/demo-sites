@@ -1,0 +1,22 @@
+{
+ "business": "SafeOak Pest Control",
+ "slug": "safeoak-pest-control",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "General pest control",
+   "tool": "tools/pest-control-cost-estimator/index.html"
+  },
+  {
+   "service": "Pest inspection & quote",
+   "tool": "tools/pest-control-cost-estimator/index.html"
+  },
+  {
+   "service": "Ongoing pest control",
+   "tool": "tools/pest-control-cost-estimator/index.html"
+  }
+ ]
+}
