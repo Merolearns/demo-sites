@@ -1,0 +1,22 @@
+{
+ "business": "UP Landscape Maintenance",
+ "slug": "up-landscape-maintenance",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Landscape maintenance",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  },
+  {
+   "service": "Garden care",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  },
+  {
+   "service": "Yard cleanups",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  }
+ ]
+}
