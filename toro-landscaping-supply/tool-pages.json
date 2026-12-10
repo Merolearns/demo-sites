@@ -1,0 +1,22 @@
+{
+ "business": "Toro Landscaping Supply",
+ "slug": "toro-landscaping-supply",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Landscaping supplies",
+   "tool": "tools/landscaping-supply-cost-estimator/index.html"
+  },
+  {
+   "service": "Landscape maintenance",
+   "tool": "tools/landscaping-supply-cost-estimator/index.html"
+  },
+  {
+   "service": "Garden care",
+   "tool": "tools/landscaping-supply-cost-estimator/index.html"
+  }
+ ]
+}
