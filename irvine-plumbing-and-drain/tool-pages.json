@@ -1,0 +1,30 @@
+{
+ "business": "Irvine Plumbing and Drain",
+ "slug": "irvine-plumbing-and-drain",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Leak repair",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Drain clearing",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Water heaters",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Fixture installation",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  },
+  {
+   "service": "Repiping",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  }
+ ]
+}
