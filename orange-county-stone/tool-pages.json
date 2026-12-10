@@ -1,0 +1,22 @@
+{
+ "business": "Orange County Stone",
+ "slug": "orange-county-stone",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Landscape maintenance",
+   "tool": "tools/stone-and-landscape-cost-estimator/index.html"
+  },
+  {
+   "service": "Garden care",
+   "tool": "tools/stone-and-landscape-cost-estimator/index.html"
+  },
+  {
+   "service": "Yard cleanups",
+   "tool": "tools/stone-and-landscape-cost-estimator/index.html"
+  }
+ ]
+}
