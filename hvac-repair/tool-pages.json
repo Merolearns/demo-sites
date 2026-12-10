@@ -1,0 +1,34 @@
+{
+ "business": "HVAC Repair",
+ "slug": "hvac-repair",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Drywall repair & paint touch-ups",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Doors, locks & hardware",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Light fixtures & ceiling fans",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Carpentry, trim & shelving",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Tile, grout & caulking",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Punch-list & small repairs",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  }
+ ]
+}
