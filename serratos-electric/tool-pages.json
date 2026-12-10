@@ -1,0 +1,30 @@
+{
+ "business": "Serratos Electric",
+ "slug": "serratos-electric",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Panel & breaker work",
+   "tool": "tools/electrician-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Lighting installation",
+   "tool": "tools/electrician-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Outlets & switches",
+   "tool": "tools/electrician-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Ceiling fans",
+   "tool": "tools/electrician-service-cost-estimator/index.html"
+  },
+  {
+   "service": "Troubleshooting & repairs",
+   "tool": "tools/electrician-service-cost-estimator/index.html"
+  }
+ ]
+}
