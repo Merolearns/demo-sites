@@ -1,0 +1,14 @@
+{
+ "business": "Royal Skyline Roofing & Exterior Solutions",
+ "slug": "royal-skyline-roofing-exterior-solutions",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Roofing Service",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
