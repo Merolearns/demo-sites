@@ -1,0 +1,14 @@
+{
+ "business": "Fresh Home Air Duct Experts",
+ "slug": "fresh-home-air-duct-experts",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Heating, Ventilating & Air Conditioning Service",
+   "tool": "tools/hvac-service-cost-estimator/index.html"
+  }
+ ]
+}
