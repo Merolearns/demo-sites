@@ -1,0 +1,14 @@
+{
+ "business": "Panaderia La Pequena",
+ "slug": "panaderia-la-pequena",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Bakery",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
