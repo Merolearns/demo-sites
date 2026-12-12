@@ -7,27 +7,23 @@
  "pricing_source": null,
  "primary_services": [
   {
-   "service": "Drywall repair & paint touch-ups",
+   "service": "AC repair",
    "tool": "tools/hvac-service-cost-estimator/index.html"
   },
   {
-   "service": "Doors, locks & hardware",
+   "service": "Heating repair",
    "tool": "tools/hvac-service-cost-estimator/index.html"
   },
   {
-   "service": "Light fixtures & ceiling fans",
+   "service": "System tune-ups",
    "tool": "tools/hvac-service-cost-estimator/index.html"
   },
   {
-   "service": "Carpentry, trim & shelving",
+   "service": "New system installation",
    "tool": "tools/hvac-service-cost-estimator/index.html"
   },
   {
-   "service": "Tile, grout & caulking",
-   "tool": "tools/hvac-service-cost-estimator/index.html"
-  },
-  {
-   "service": "Punch-list & small repairs",
+   "service": "Thermostats & controls",
    "tool": "tools/hvac-service-cost-estimator/index.html"
   }
  ]

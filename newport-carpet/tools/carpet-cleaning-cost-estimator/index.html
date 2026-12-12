@@ -10,9 +10,10 @@
 <meta property="og:description" content="Free carpet cleaning cost tool from Newport Carpet in Newport Beach. Runs entirely in your browser. Call +1 949-400-7253.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://merolearns.github.io/demo-sites/newport-carpet/tools/carpet-cleaning-cost-estimator/">
-
+<meta property="og:image" content="https://merolearns.github.io/demo-sites/newport-carpet/og.webp">
 <meta name="theme-color" content="#10151D">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23B7791F%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27sans-serif%27%20font-size%3D%2724%27%20font-weight%3D%27700%27%20fill%3D%27%2317120d%27%20text-anchor%3D%27middle%27%3ENC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <style>:root{--bg:#10151D;--bg2:#161E29;--ink:#F4F1E9;--muted:#A8B3C2;--accent:#B7791F;--accent-text:#B7791F;--accent-ink:#10151D;--card:#18212E;--line:rgba(244,241,233,.15);--font-display:'Space Grotesk',system-ui,sans-serif;--font-body:system-ui,-apple-system,'Segoe UI',sans-serif;--accent2:#155E75;--accent-deep:#7E5208;}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -178,14 +179,14 @@ html.js-motion .reveal{opacity:1;transform:none}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does this cost in Newport Beach?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the job, quantity, scope and condition. This estimator uses sample planning ranges for jobs like carpet cleaning, upholstery service, furniture repair, then scales them by quantity, scope and condition. Newport Carpet confirms the real price before any work begins. Call +1 949-400-7253."}}, {"@type": "Question", "name": "Why does quantity change the range?", "acceptedAnswer": {"@type": "Answer", "text": "Extra items, rooms or areas in the same visit usually cost less each than the first one, because travel and setup happen once. The estimator applies a smaller add-on for each extra unit instead of multiplying the whole job."}}, {"@type": "Question", "name": "What makes one job cost more than another?", "acceptedAnswer": {"@type": "Answer", "text": "Scope and condition. Larger or more involved work, difficult access, and poor existing condition all add time and materials, which is why the estimator asks about them."}}, {"@type": "Question", "name": "What services does Newport Carpet list?", "acceptedAnswer": {"@type": "Answer", "text": "The demo lists Carpet cleaning, Upholstery service, Furniture repair. Call +1 949-400-7253 to talk through which one fits your job."}}, {"@type": "Question", "name": "Is this estimator a quote?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a planning estimate using sample ranges for this demo concept. No published prices are shown on this demo, and Newport Carpet confirms the real price before any work begins."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Carpet Cleaning Cost Estimator in Newport Beach", "url": "https://merolearns.github.io/demo-sites/newport-carpet/tools/carpet-cleaning-cost-estimator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Newport Carpet", "telephone": "+19494007253", "address": "341 La Jolla Dr, Newport Beach, CA, 92663"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Carpet Cleaning Cost Estimator in Newport Beach", "url": "https://merolearns.github.io/demo-sites/newport-carpet/tools/carpet-cleaning-cost-estimator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Newport Carpet", "telephone": "+19494007253", "address": "Newport Beach, CA"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Newport Carpet", "item": "https://merolearns.github.io/demo-sites/newport-carpet/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://merolearns.github.io/demo-sites/newport-carpet/"}, {"@type": "ListItem", "position": 3, "name": "Carpet Cleaning Cost Estimator in Newport Beach", "item": "https://merolearns.github.io/demo-sites/newport-carpet/tools/carpet-cleaning-cost-estimator/"}]}</script>
 </head>
 <body>
 
 <div class="demo-badge" role="note">Demo concept — not affiliated with Newport Carpet<button type="button" aria-label="Dismiss demo notice" onclick="this.parentElement.remove()">&times;</button></div>
 <div class="hero-shell">
-
+<canvas id="ambient-3d" data-accent="#B7791F" data-accent2="#155E75" aria-hidden="true"></canvas>
 <div class="hero-word" aria-hidden="true">Newport Beach</div>
 <div class="wrap hero-inner">
 <header class="topbar">
@@ -201,11 +202,10 @@ html.js-motion .reveal{opacity:1;transform:none}
 <p class="fact"><span class="star" aria-hidden="true">★</span> Rated 5 from 1 review on Google</p>
 <div class="privacy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p style="margin:0"><strong>Private by design.</strong> This tool runs entirely in your browser. Nothing you enter leaves your device, and there is no sign-up.</p></div>
 </div>
-<figure class="hero-art" role="img" aria-label="Illustrative artwork for Newport Carpet">
+<figure class="hero-visual">
+<img src="../../og.webp" alt="Illustrative sample photo for Newport Carpet — Cleaning Service in Newport Beach" width="1200" height="630" fetchpriority="high" decoding="async" style="object-position:50% 50%;--img-scale:1">
 <div class="hero-chip">Carpet cleaning · Upholstery service<span>Free · runs in your browser</span></div>
-<div class="art-word">Carpet Cleaning Cost <em>in Newport Beach</em></div>
-<p class="art-sub">Sample planning ranges · confirmed by Newport Carpet before work begins</p>
-<figcaption>Illustrative visual — sample artwork</figcaption>
+<figcaption>Illustrative photo — sample imagery</figcaption>
 </figure>
 </section>
 </div>
@@ -249,7 +249,7 @@ html.js-motion .reveal{opacity:1;transform:none}
 </section>
 
 <footer>
-<p><strong>Newport Carpet</strong> · 341 La Jolla Dr, Newport Beach, CA, 92663 · <a href="tel:+19494007253">+1 949-400-7253</a></p>
+<p><strong>Newport Carpet</strong> · Newport Beach, CA · <a href="tel:+19494007253">+1 949-400-7253</a></p>
 <p>This free tool runs entirely in your browser. Estimates are planning guides, not quotes.</p>
 </footer>
 </main>
@@ -403,6 +403,98 @@ html.js-motion .reveal{opacity:1;transform:none}
       visual.style.setProperty("--py", (y * -9).toFixed(1) + "px");
     });
   }
+})();
+</script>
+
+
+<script type="module" id="ambient-3d-js">
+(function () {
+  var canvas = document.getElementById("ambient-3d");
+  if (!canvas) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (navigator.connection && navigator.connection.saveData) return;
+  function start() {
+    import("../../three.module.min.js").then(function (THREE) {
+      var renderer;
+      try {
+        renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+      } catch (e) { return; }
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+      var scene = new THREE.Scene();
+      var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+      camera.position.z = 8;
+      var cA = new THREE.Color(canvas.dataset.accent || "#E8622C");
+      var cB = new THREE.Color(canvas.dataset.accent2 || "#2E6E9E");
+      // Particle field in brand colors.
+      var N = 420, pos = new Float32Array(N * 3), col = new Float32Array(N * 3);
+      for (var i = 0; i < N; i++) {
+        pos[i * 3] = (Math.random() - 0.5) * 16;
+        pos[i * 3 + 1] = (Math.random() - 0.5) * 8;
+        pos[i * 3 + 2] = (Math.random() - 0.5) * 5;
+        var c = Math.random() < 0.62 ? cA : cB;
+        col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b;
+      }
+      var pg = new THREE.BufferGeometry();
+      pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      pg.setAttribute("color", new THREE.BufferAttribute(col, 3));
+      var points = new THREE.Points(pg, new THREE.PointsMaterial({
+        size: 0.045, vertexColors: true, transparent: true, opacity: 0.75,
+        depthWrite: false
+      }));
+      scene.add(points);
+      function wire(geo, color, x, y, s, op) {
+        var m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({
+          color: color, wireframe: true, transparent: true, opacity: op
+        }));
+        m.position.set(x, y, -1.2); m.scale.setScalar(s); scene.add(m); return m;
+      }
+      var shapes = [
+        wire(new THREE.IcosahedronGeometry(1.15, 0), cA, 3.9, 1.5, 1, 0.34),
+        wire(new THREE.TorusGeometry(0.85, 0.3, 10, 28), cB, -4.3, -1.4, 1, 0.3),
+        wire(new THREE.OctahedronGeometry(0.7, 0), cA, -3.4, 1.9, 1, 0.26)
+      ];
+      var running = true, visible = true, raf = 0, t0 = performance.now();
+      function resize() {
+        var w = canvas.clientWidth || 1, h = canvas.clientHeight || 1;
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h; camera.updateProjectionMatrix();
+      }
+      resize();
+      if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas);
+      else window.addEventListener("resize", resize);
+      function frame(now) {
+        if (!running) return;
+        var t = (now - t0) / 1000;
+        points.rotation.y = t * 0.03;
+        points.rotation.x = Math.sin(t * 0.12) * 0.05;
+        shapes.forEach(function (m, i) {
+          m.rotation.x = t * (0.14 + i * 0.05);
+          m.rotation.y = t * (0.18 + i * 0.04);
+          m.position.y += Math.sin(t * 0.7 + i * 2.1) * 0.0016;
+        });
+        renderer.render(scene, camera);
+        raf = requestAnimationFrame(frame);
+      }
+      function play() { if (visible && !document.hidden && !running) { running = true; raf = requestAnimationFrame(frame); } }
+      function pause() { running = false; cancelAnimationFrame(raf); }
+      raf = requestAnimationFrame(frame);
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (es) {
+          visible = es[0].isIntersecting;
+          if (visible) play(); else pause();
+        }).observe(canvas);
+      }
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) pause(); else play();
+      });
+    }).catch(function () { /* graceful no-op: CSS mesh hero stands alone */ });
+  }
+  function idle() {
+    if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 1600 });
+    else setTimeout(start, 900);
+  }
+  if (document.readyState === "complete") idle();
+  else window.addEventListener("load", idle);
 })();
 </script>
 

@@ -7,11 +7,7 @@
  "pricing_source": null,
  "primary_services": [
   {
-   "service": "Drywall repair & paint touch-ups",
-   "tool": "tools/electrician-service-cost-estimator/index.html"
-  },
-  {
-   "service": "Doors, locks & hardware",
+   "service": "Lighting installation",
    "tool": "tools/electrician-service-cost-estimator/index.html"
   },
   {
@@ -19,15 +15,15 @@
    "tool": "tools/electrician-service-cost-estimator/index.html"
   },
   {
-   "service": "Carpentry, trim & shelving",
+   "service": "Outlets & switches",
    "tool": "tools/electrician-service-cost-estimator/index.html"
   },
   {
-   "service": "Tile, grout & caulking",
+   "service": "Panel & breaker work",
    "tool": "tools/electrician-service-cost-estimator/index.html"
   },
   {
-   "service": "Punch-list & small repairs",
+   "service": "Troubleshooting & repairs",
    "tool": "tools/electrician-service-cost-estimator/index.html"
   }
  ]
