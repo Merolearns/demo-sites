@@ -1,0 +1,14 @@
+{
+ "business": "Handyman",
+ "slug": "handyman",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Home Improvement",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  }
+ ]
+}

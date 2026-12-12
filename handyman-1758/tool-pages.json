@@ -1,0 +1,14 @@
+{
+ "business": "Handyman 1758",
+ "slug": "handyman-1758",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Masonry Contractor",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  }
+ ]
+}
