@@ -1,0 +1,14 @@
+{
+ "business": "Koketas Nail Salon",
+ "slug": "koketas-nail-salon",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Nail Salon",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
