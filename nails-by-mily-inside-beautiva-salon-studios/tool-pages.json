@@ -1,0 +1,14 @@
+{
+ "business": "Nails by Mily (Inside Beautiva Salon Studios)",
+ "slug": "nails-by-mily-inside-beautiva-salon-studios",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Nail Salon",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
