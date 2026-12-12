@@ -1,0 +1,14 @@
+{
+ "business": "Rock N Roll Me Hair Studio",
+ "slug": "rock-n-roll-me-hair-studio",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Hair Salon",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "business": "Hair Architects Grooming and Styling Studio",
+ "slug": "hair-architects-grooming-and-styling-studio",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Hair Salon",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
