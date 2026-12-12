@@ -1,0 +1,14 @@
+{
+ "business": "Rumorz Kutz",
+ "slug": "rumorz-kutz",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Barber Shop",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
