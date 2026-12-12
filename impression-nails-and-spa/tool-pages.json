@@ -1,0 +1,14 @@
+{
+ "business": "Impression Nails and Spa",
+ "slug": "impression-nails-and-spa",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Nail Salon",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
