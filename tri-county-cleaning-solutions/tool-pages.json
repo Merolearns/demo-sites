@@ -1,0 +1,14 @@
+{
+ "business": "Tri-County Cleaning Solutions",
+ "slug": "tri-county-cleaning-solutions",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Cleaning Service",
+   "tool": "tools/house-cleaning-cost-estimator/index.html"
+  }
+ ]
+}
