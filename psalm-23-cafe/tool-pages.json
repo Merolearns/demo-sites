@@ -1,0 +1,14 @@
+{
+ "business": "Psalm 23 Cafe",
+ "slug": "psalm-23-cafe",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Cafe",
+   "tool": "tools/service-cost-estimator/index.html"
+  }
+ ]
+}
