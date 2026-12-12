@@ -1,0 +1,14 @@
+{
+ "business": "The Pro Team",
+ "slug": "the-pro-team",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Window Installation Service",
+   "tool": "tools/window-cleaning-cost-estimator/index.html"
+  }
+ ]
+}
