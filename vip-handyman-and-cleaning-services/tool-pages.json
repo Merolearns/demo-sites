@@ -1,0 +1,14 @@
+{
+ "business": "VIP Handyman and Cleaning Services",
+ "slug": "vip-handyman-and-cleaning-services",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Handyman",
+   "tool": "tools/house-cleaning-cost-estimator/index.html"
+  }
+ ]
+}
