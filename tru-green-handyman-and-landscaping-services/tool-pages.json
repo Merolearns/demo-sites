@@ -1,0 +1,14 @@
+{
+ "business": "Tru Green Handyman and Landscaping Services",
+ "slug": "tru-green-handyman-and-landscaping-services",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Handyman",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  }
+ ]
+}
