@@ -1,0 +1,14 @@
+{
+ "business": "Friendly Fosters Cleaning Services",
+ "slug": "friendly-fosters-cleaning-services",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Cleaning Service",
+   "tool": "tools/house-cleaning-cost-estimator/index.html"
+  }
+ ]
+}
