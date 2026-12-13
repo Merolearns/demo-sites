@@ -1,0 +1,14 @@
+{
+ "business": "Leomax Handyman and Mechanic",
+ "slug": "leomax-handyman-and-mechanic",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Handyman",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  }
+ ]
+}
