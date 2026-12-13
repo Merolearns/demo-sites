@@ -1,0 +1,14 @@
+{
+ "business": "Pinnacle West Exterminators",
+ "slug": "pinnacle-west-exterminators",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Pest Control Service",
+   "tool": "tools/pest-control-cost-estimator/index.html"
+  }
+ ]
+}
