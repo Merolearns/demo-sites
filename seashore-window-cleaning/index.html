@@ -237,7 +237,7 @@ try{const c=localStorage.getItem('cf-consent');
 // ambient 3D (same-origin sidecar, lazy, decorative)
 (async()=>{try{
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const THREE=await import('./three.module.min.js');
+ const THREE=await import('../three.module.min.js');
  const cv=document.getElementById('gl'),hero=cv.parentElement;
  const r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:false});
  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(60,1,.1,100);cam.position.z=14;
