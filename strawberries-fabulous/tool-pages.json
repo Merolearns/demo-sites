@@ -1,0 +1,14 @@
+{
+ "business": "Strawberries Fabulous",
+ "slug": "strawberries-fabulous",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Bakery",
+   "tool": "tools/bakery-order-cost-estimator/index.html"
+  }
+ ]
+}
