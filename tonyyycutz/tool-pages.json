@@ -8,7 +8,7 @@
  "primary_services": [
   {
    "service": "Barber Shop",
-   "tool": "tools/service-cost-estimator/index.html"
+   "tool": "tools/barber-service-cost-estimator/index.html"
   }
  ]
 }
