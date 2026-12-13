@@ -1,0 +1,14 @@
+{
+ "business": "Len Leon Keratin Salon",
+ "slug": "len-leon-keratin-salon",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Hair Salon",
+   "tool": "tools/hair-service-cost-estimator/index.html"
+  }
+ ]
+}
