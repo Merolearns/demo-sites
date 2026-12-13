@@ -1,0 +1,14 @@
+{
+ "business": "Landscaping Company",
+ "slug": "landscaping-company",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Contractor",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  }
+ ]
+}
