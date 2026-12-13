@@ -90,6 +90,57 @@ footer a{color:#fff}
  padding:2.2rem;color:#fff;background:linear-gradient(160deg,var(--accent),var(--deep))}
 .hero-panel b{font-family:Georgia,serif;font-size:1.7rem;line-height:1.15}
 .hero-panel span{color:#ffffffd9}.hero-panel small{opacity:.75;font-size:.78rem}
+
+/* Micro-interactions (Dec 13, 2026 — post DgPDbiKTKlN, fitting patterns
+   only): hover glow/shadow (#1), accordion (#21), image zoom (#23),
+   input focus ring (#25). Subtle, brand-accent, no blue flash (tap
+   highlight already transparent; focus ring is keyboard-only). */
+a{transition:color .18s ease}
+nav a:not(.callbtn){background-image:linear-gradient(var(--accent),var(--accent));background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;padding-bottom:2px;transition:color .18s ease,background-size .25s cubic-bezier(.22,1,.36,1)}
+nav a:not(.callbtn):hover{background-size:100% 2px}
+.callbtn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px var(--accent)}
+.btn:hover{box-shadow:0 22px 42px -14px var(--accent)}
+.btn:active,.callbtn:active{transform:scale(.97)}
+.btn-o:hover{background:color-mix(in srgb,var(--accent) 12%,#fff)}
+.toolband .btn:hover{box-shadow:0 20px 38px -14px #00000088}
+.badge button{transition:background .18s ease,transform .18s ease}
+.badge button:hover{background:#ffffff26}
+.badge button:active{transform:scale(.92)}
+.chip{transition:transform .18s ease,border-color .18s ease}
+.chip:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.hero-art img{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.hero-art:hover img{transform:scale(1.02)}
+.card{transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s ease,border-color .2s ease}
+.card:hover{box-shadow:0 30px 52px -24px #0000004d;border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.step{transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s ease}
+.step:hover{transform:translateY(-4px);box-shadow:0 24px 44px -26px #00000045}
+.gallery img{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+.gallery img:hover{transform:scale(1.02);box-shadow:0 30px 52px -24px #00000059}
+details{transition:border-color .18s ease,box-shadow .18s ease}
+details:hover{border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+details[open]{box-shadow:0 20px 40px -28px #00000040}
+summary{transition:color .18s ease}
+summary:hover{color:var(--accent-text)}
+summary::marker{color:var(--accent)}
+form input,form select,form textarea{transition:border-color .18s ease,box-shadow .18s ease}
+form input:hover,form select:hover,form textarea:hover{border-color:color-mix(in srgb,var(--accent) 55%,#fff)}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 24%,transparent);outline:none}
+form button:active{transform:scale(.98)}
+.info a{transition:color .18s ease,text-decoration-color .18s ease}
+.info a:hover{color:var(--accent-text)}
+footer a{transition:opacity .18s ease}
+footer a:hover{opacity:.75}
+.consent button{transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.consent button:hover{transform:translateY(-2px)}
+.consent .ok:hover{box-shadow:0 14px 28px -12px var(--accent)}
+.consent button:active{transform:scale(.97)}
+@media(hover:none){
+ .btn:hover,.callbtn:hover,.card:hover,.step:hover,.chip:hover,.gallery img:hover,.hero-art:hover img,.consent button:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .btn:hover,.callbtn:hover,.card:hover,.step:hover,.chip:hover,.gallery img:hover,.hero-art:hover img,.btn:active,.callbtn:active,.badge button:active,.consent button:active,form button:active{transform:none}
+}
 </style>
 </head><body>
 <div class="badge">Demo concept — not affiliated with Signature Home.<button aria-label="Dismiss">×</button></div>
