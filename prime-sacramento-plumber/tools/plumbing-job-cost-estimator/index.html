@@ -414,7 +414,7 @@ html.js-motion .reveal{opacity:1;transform:none}
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if (navigator.connection && navigator.connection.saveData) return;
   function start() {
-    import("../../three.module.min.js").then(function (THREE) {
+    import("../../../three.module.min.js").then(function (THREE) {
       var renderer;
       try {
         renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
