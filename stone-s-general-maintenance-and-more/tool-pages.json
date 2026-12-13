@@ -1,0 +1,14 @@
+{
+ "business": "Stone's General Maintenance and More",
+ "slug": "stone-s-general-maintenance-and-more",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Handyman",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  }
+ ]
+}
