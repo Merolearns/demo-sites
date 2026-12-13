@@ -1,0 +1,14 @@
+{
+ "business": "LGC Hair Care Salon",
+ "slug": "lgc-hair-care-salon",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Hair Salon",
+   "tool": "tools/hair-service-cost-estimator/index.html"
+  }
+ ]
+}

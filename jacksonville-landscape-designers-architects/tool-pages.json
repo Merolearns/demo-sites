@@ -1,0 +1,14 @@
+{
+ "business": "Jacksonville Landscape Designers & Architects",
+ "slug": "jacksonville-landscape-designers-architects",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Landscape Company",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  }
+ ]
+}
