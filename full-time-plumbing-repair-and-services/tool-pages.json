@@ -1,0 +1,14 @@
+{
+ "business": "Full-Time Plumbing Repair and Services",
+ "slug": "full-time-plumbing-repair-and-services",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Plumbing Service",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  }
+ ]
+}
