@@ -8,7 +8,7 @@
  "primary_services": [
   {
    "service": "Bakery",
-   "tool": "tools/service-cost-estimator/index.html"
+   "tool": "tools/bakery-order-cost-estimator/index.html"
   }
  ]
 }

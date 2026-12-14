@@ -8,7 +8,7 @@
  "primary_services": [
   {
    "service": "Hair Salon",
-   "tool": "tools/service-cost-estimator/index.html"
+   "tool": "tools/nail-service-cost-estimator/index.html"
   }
  ]
 }
