@@ -11,12 +11,12 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://merolearns.github.io/demo-sites/change-of-seasons/tools/landscaping-cost-estimator/">
 <meta property="og:image" content="https://merolearns.github.io/demo-sites/change-of-seasons/og.webp">
-<meta name="theme-color" content="#4C9A2A">
+<meta name="theme-color" content="#2E5D2C">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<style>:root{--bg:#FAF7F0;--bg2:#F3ECDF;--ink:#17130E;--muted:#655B4C;--accent:#4C9A2A;--accent-text:#2F6218;--accent-ink:#FFFFFF;--card:#FFFFFF;--line:#E4D9C6;--font-display:'Space Grotesk',system-ui,sans-serif;--font-body:system-ui,-apple-system,'Segoe UI',sans-serif;--accent2:#8A5A33;--accent-deep:#2F6218;}
+<style>:root{--bg:#F3FBE6;--bg2:#C7E9A5;--ink:#1B3B1A;--muted:#655B4C;--accent:#2E5D2C;--accent-text:#2E5D2C;--accent-ink:#FFFFFF;--card:#FFFFFF;--line:#C7E9A5;--font-display:'Space Grotesk',system-ui,sans-serif;--font-body:system-ui,-apple-system,'Segoe UI',sans-serif;--accent2:#8FCF6A;--accent-deep:#2E5D2C;}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}a,button,input,select,textarea,summary,label{-webkit-tap-highlight-color:transparent}a:focus,button:focus,summary:focus{outline:none}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;color-scheme:light}
 h1,h2,h3{font-family:var(--font-display);line-height:1.08;margin:0 0 .5rem;overflow-wrap:break-word;text-wrap:balance}
 p{margin:0 0 1rem;overflow-wrap:break-word;text-wrap:pretty}
@@ -29,7 +29,7 @@ main.wrap{position:relative;z-index:3;padding-bottom:3.5rem}
 .demo-badge button:hover{background:rgba(243,233,215,.14)}
 .demo-badge button:active{transform:scale(.94)}
 /* ---- V8 hero: light cream stage, layered mesh, ambient 3D ---- */
-.hero-shell{color-scheme:light;position:relative;overflow:hidden;padding-top:1.1rem;background-color:#FDFAF3;color:#17120d;
+.hero-shell{color-scheme:light;position:relative;overflow:hidden;padding-top:1.1rem;background-color:var(--bg);color:var(--ink);
 background-image:
 radial-gradient(52rem 30rem at 88% -10%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 62%),
 radial-gradient(42rem 26rem at -12% 108%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 60%),
@@ -177,6 +177,35 @@ html{scroll-behavior:auto}
 *,*::before,*::after{transition:none!important;animation:none!important}
 html.js-motion .reveal{opacity:1;transform:none}
 }
+
+/* Micro-interactions (Dec 13, 2026 — post DgPDbiKTKlN, fitting patterns
+   only): hover glow/shadow (#1), checkbox/radio state (#4/#5), accordion
+   (#21), input focus ring (#25, above). Subtle, brand-accent, no blue
+   flash (tap highlight already transparent; focus ring keyboard-only). */
+a{transition:color .18s ease}
+.topbar .call:active{transform:scale(.97)}
+.crumb a{transition:color .18s ease}
+.btn:hover{box-shadow:0 26px 52px -16px var(--accent)}
+.btn-ghost:hover{box-shadow:0 20px 40px -20px rgba(23,18,13,.45)}
+.service-pills li{transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.service-pills li:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--accent) 18%,transparent);border-color:color-mix(in srgb,var(--accent) 65%,transparent)}
+.choice:active{transform:scale(.99)}
+.choice input{transition:transform .18s cubic-bezier(.22,1,.36,1)}
+.choice:has(input:checked) input{transform:scale(1.12)}
+summary{transition:color .18s ease}
+summary:hover{color:var(--accent-text)}
+details[open] p{animation:fadein .3s ease both}
+@keyframes fadein{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+footer a:hover{text-decoration:underline}
+.c-accept:hover{box-shadow:0 14px 28px -12px var(--accent)}
+.c-decline:hover{border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
+@media(hover:none){
+ .btn:hover,.btn-ghost:hover,.topbar .call:hover,.consent-bar button:hover,.service-pills li:hover,.choice:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .btn:hover,.btn-ghost:hover,.topbar .call:hover,.consent-bar button:hover,.service-pills li:hover,.choice:hover,.btn:active,.btn-ghost:active,.topbar .call:active,.choice:active,.choice:has(input:checked) input{transform:none}
+ details[open] p{animation:none}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does this cost in Sacramento?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the job, quantity, scope and condition. This estimator uses sample planning ranges for jobs like landscape maintenance, garden care, yard cleanups, then scales them by quantity, scope and condition. Change of Seasons confirms the real price before any work begins. Call +1 916-835-6920."}}, {"@type": "Question", "name": "Why does quantity change the range?", "acceptedAnswer": {"@type": "Answer", "text": "Extra items, rooms or areas in the same visit usually cost less each than the first one, because travel and setup happen once. The estimator applies a smaller add-on for each extra unit instead of multiplying the whole job."}}, {"@type": "Question", "name": "What makes one job cost more than another?", "acceptedAnswer": {"@type": "Answer", "text": "Scope and condition. Larger or more involved work, difficult access, and poor existing condition all add time and materials, which is why the estimator asks about them."}}, {"@type": "Question", "name": "What services does Change of Seasons list?", "acceptedAnswer": {"@type": "Answer", "text": "The demo lists Landscape Company. Call +1 916-835-6920 to talk through which one fits your job."}}, {"@type": "Question", "name": "Is this estimator a quote?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a planning estimate using sample ranges for this demo concept. No published prices are shown on this demo, and Change of Seasons confirms the real price before any work begins."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Landscaping Cost Estimator in Sacramento", "url": "https://merolearns.github.io/demo-sites/change-of-seasons/tools/landscaping-cost-estimator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "LocalBusiness", "name": "Change of Seasons", "telephone": "+19168356920", "address": "561 Pala Way, Sacramento, CA, 95819"}}</script>
@@ -186,7 +215,7 @@ html.js-motion .reveal{opacity:1;transform:none}
 
 <div class="demo-badge" role="note">Demo concept — not affiliated with Change of Seasons<button type="button" aria-label="Dismiss demo notice" onclick="this.parentElement.remove()">&times;</button></div>
 <div class="hero-shell">
-<canvas id="ambient-3d" data-accent="#4C9A2A" data-accent2="#8A5A33" aria-hidden="true"></canvas>
+<canvas id="ambient-3d" data-accent="#2E5D2C" data-accent2="#8FCF6A" aria-hidden="true"></canvas>
 <div class="hero-word" aria-hidden="true">Sacramento</div>
 <div class="wrap hero-inner">
 <header class="topbar">
