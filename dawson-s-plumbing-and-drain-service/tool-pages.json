@@ -1,0 +1,14 @@
+{
+ "business": "Dawson's Plumbing and Drain Service",
+ "slug": "dawson-s-plumbing-and-drain-service",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Plumbing Service",
+   "tool": "tools/plumbing-job-cost-estimator/index.html"
+  }
+ ]
+}
