@@ -1,0 +1,14 @@
+{
+ "business": "Tangled T's hair studio",
+ "slug": "tangled-t-s-hair-studio",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Hair Salon",
+   "tool": "tools/hair-service-cost-estimator/index.html"
+  }
+ ]
+}
