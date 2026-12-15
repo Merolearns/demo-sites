@@ -117,9 +117,12 @@
     nav.topnav a{margin-left:12px}
     .panel{padding:22px 20px}
   }
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink,#1C1917);color:#fff;padding:.7rem 1.1rem;z-index:60;border-radius:0 0 12px 0;font-weight:700}
+  .skip:focus{left:0}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
   <div class="wrap">
@@ -132,7 +135,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <div class="wrap">
 
     <div class="hero">
