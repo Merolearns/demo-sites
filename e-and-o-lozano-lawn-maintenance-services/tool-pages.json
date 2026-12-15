@@ -1,0 +1,14 @@
+{
+ "business": "E and O Lozano Lawn Maintenance Services",
+ "slug": "e-and-o-lozano-lawn-maintenance-services",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Landscape Company",
+   "tool": "tools/landscaping-cost-estimator/index.html"
+  }
+ ]
+}
