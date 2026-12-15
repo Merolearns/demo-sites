@@ -1,0 +1,14 @@
+{
+ "business": "Gel Nails by Eleena Vo",
+ "slug": "gel-nails-by-eleena-vo",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Nail Salon",
+   "tool": "tools/nail-service-cost-estimator/index.html"
+  }
+ ]
+}
