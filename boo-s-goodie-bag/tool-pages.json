@@ -1,0 +1,14 @@
+{
+ "business": "Boo's Goodie Bag",
+ "slug": "boo-s-goodie-bag",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Handyman",
+   "tool": "tools/handyman-job-cost-estimator/index.html"
+  }
+ ]
+}
