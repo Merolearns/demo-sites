@@ -1,0 +1,14 @@
+{
+ "business": "Airora Air vent cleaning Service",
+ "slug": "airora-air-vent-cleaning-service",
+ "demo": true,
+ "generated_by": "site-generator/tool_pages.py",
+ "pricing_kind": "sample",
+ "pricing_source": null,
+ "primary_services": [
+  {
+   "service": "Cleaning Service",
+   "tool": "tools/house-cleaning-cost-estimator/index.html"
+  }
+ ]
+}
