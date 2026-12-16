@@ -115,6 +115,67 @@
     .hero{padding-top:24px}
     nav.topnav a{margin-left:12px}
   }
+
+  /* Transitions kit (Dec 15, 2026): button-to-progress, tab pill glide,
+     skeleton handoff. Transform/opacity only; reduced-motion instant. */
+  *{-webkit-tap-highlight-color:transparent}
+  .btn{position:relative;overflow:hidden;isolation:isolate;
+    transition:transform .18s ease,background .18s ease}
+  .btn:active{transform:scale(.97)}
+  .btn .btn-label{position:relative;z-index:1}
+  .btn .btn-bar{position:absolute;inset:0;background:rgba(255,255,255,.30);
+    transform:scaleX(0);transform-origin:left center;opacity:0;pointer-events:none}
+  .btn.ghost .btn-bar{background:var(--accent-soft)}
+  .btn.is-progress .btn-bar{opacity:1;animation:btnfill 1.8s cubic-bezier(.22,1,.36,1) forwards}
+  @keyframes btnfill{0%{transform:scaleX(0)}55%{transform:scaleX(.7)}100%{transform:scaleX(.92)}}
+  .btn.is-done .btn-bar{opacity:1;transform:scaleX(1);
+    transition:transform .3s ease,opacity .3s ease}
+  .btn.is-error .btn-bar{opacity:0;transform:scaleX(0);
+    transition:transform .25s ease,opacity .25s ease}
+  .form-status{min-height:1.4em;margin:10px 0 0;text-align:center;
+    font-size:.92rem;color:var(--muted)}
+  .skeleton{display:none;border-radius:12px;padding:18px 20px;margin:18px 0 0;
+    border:1.5px solid var(--line);background:#fff}
+  .skeleton.show{display:block;animation:skfade .25s ease both}
+  .skeleton .sk-line{position:relative;overflow:hidden;height:14px;border-radius:7px;
+    background:#F1E7D7;margin:0 0 12px}
+  .skeleton .sk-line:last-child{margin-bottom:0}
+  .skeleton .sk-line.w60{width:60%}
+  .skeleton .sk-line.w85{width:85%}
+  .skeleton .sk-line.w40{width:40%}
+  .skeleton .sk-line::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);
+    transform:translateX(-100%);animation:shimmer 1.2s ease infinite}
+  @keyframes shimmer{to{transform:translateX(100%)}}
+  @keyframes skfade{from{opacity:0}to{opacity:1}}
+  .msg.show{animation:msgin .35s cubic-bezier(.22,1,.36,1) both}
+  @keyframes msgin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .steps-line{position:relative}
+  .steps-line span{position:relative;z-index:1;transition:color .3s ease,border-color .3s ease}
+  .steps-line span.active{border-color:var(--accent);color:var(--accent-ink)}
+  .steps-line .pill{position:absolute;top:0;left:0;height:100%;border-radius:999px;
+    background:var(--accent-soft);border:1.5px solid var(--accent);z-index:0;
+    transform-origin:left center;opacity:0;pointer-events:none;padding:0}
+  .steps-line .pill.on{opacity:1;
+    transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .3s ease}
+  .vsl-slot{position:relative}
+  .vsl-skeleton{position:absolute;left:0;right:0;top:0;aspect-ratio:16/9;
+    border-radius:12px;overflow:hidden;background:#EDE3D3;z-index:2;
+    transition:opacity .45s ease}
+  .vsl-skeleton::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);
+    transform:translateX(-100%);animation:shimmer 1.4s ease infinite}
+  .vsl-skeleton.done{opacity:0;pointer-events:none}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;
+    clip:rect(0 0 0 0);white-space:nowrap}
+  @media (prefers-reduced-motion:reduce){
+    .btn,.btn .btn-bar,.skeleton,.skeleton .sk-line::after,.msg.show,
+    .steps-line .pill,.steps-line span,.vsl-skeleton,.vsl-skeleton::after{
+      animation:none!important;transition:none!important}
+    .btn:active{transform:none}
+    .btn.is-progress .btn-bar{transform:scaleX(.92)}
+    html{scroll-behavior:auto}
+  }
 </style>
 </head>
 <body>
@@ -141,7 +202,8 @@
         then pick a time for a <strong>15-minute call</strong>. On the call we walk through a
         demo website we build for your business first — <strong>you decide after seeing it</strong>,
         yes or no, no pressure either way.</p>
-      <div class="steps-line" aria-label="How this page works">
+      <div class="steps-line" id="steps-line" aria-label="How this page works">
+        <span class="pill" id="steps-pill" aria-hidden="true"></span>
         <span><b>1</b> Answer 4 questions</span>
         <span><b>2</b> Pick a 15-minute time</span>
         <span><b>3</b> See your demo on the call</span>
@@ -213,17 +275,20 @@
           <span>I agree Merolearns Studio may contact me about my request and occasional offers by call, text, or email, including automated or AI-voice calls/texts to the number I gave. Consent is not a condition of purchase. Reply STOP to opt out of texts.</span>
         </label>
 
-        <button class="btn block" id="submit-btn" type="submit">Send my answers</button>
+        <button class="btn block" id="submit-btn" type="submit"><span class="btn-bar" aria-hidden="true"></span><span class="btn-label" id="submit-label">Send my answers</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         <p class="fine">Next step after you send: pick your 15-minute call time. No payment on this page.</p>
 
-        <div class="msg success" id="success-msg" role="status" aria-live="polite">
+        <div class="skeleton" id="result-skeleton" aria-hidden="true"><div class="sk-line w60"></div><div class="sk-line w85"></div><div class="sk-line w40"></div></div>
+
+        <div class="msg success" id="success-msg" role="status" aria-live="polite" tabindex="-1">
           <h3>Thanks — now pick your 15-minute call time</h3>
           <p>Your answers are in. Pick a time that works for you and we will walk through your demo together on the call.</p>
           <a class="btn" href="https://cal.com/merolearns/15-minute-intro-call">Pick my call time</a>
           <p class="fine" style="text-align:left;margin-top:10px">Taking you to the calendar in a moment — or tap the button above.</p>
         </div>
 
-        <div class="msg error" id="error-msg" role="alert">
+        <div class="msg error" id="error-msg" role="alert" tabindex="-1">
           <h3>That did not go through</h3>
           <p id="error-detail">Something went wrong sending your answers. You can still book the call directly — we will ask the same questions there.</p>
           <a class="btn" href="https://cal.com/merolearns/15-minute-intro-call">Book my 15-minute call</a>
@@ -262,6 +327,35 @@
   var successMsg = document.getElementById('success-msg');
   var errorMsg = document.getElementById('error-msg');
   var errorDetail = document.getElementById('error-detail');
+  var btnLabel = document.getElementById('submit-label');
+  var formStatus = document.getElementById('form-status');
+  var skeleton = document.getElementById('result-skeleton');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var scrollBehavior = reduced ? 'auto' : 'smooth';
+
+  /* Tab pill glide: the pill slides behind the step indicator as the
+     form fills (step 1 answering -> step 2 ready -> step 3 sent).
+     Decorative; the step text stays the accessible signal. */
+  var stepsLine = document.getElementById('steps-line');
+  var pill = document.getElementById('steps-pill');
+  var stepSpans = stepsLine.querySelectorAll('span:not(.pill)');
+  function movePill(index) {
+    var target = stepSpans[index];
+    if (!target) return;
+    stepSpans.forEach(function (sp, i) { sp.classList.toggle('active', i === index); });
+    pill.style.width = target.offsetWidth + 'px';
+    pill.style.transform = 'translateX(' + target.offsetLeft + 'px) translateY(' + target.offsetTop + 'px)';
+    pill.style.height = target.offsetHeight + 'px';
+    pill.classList.add('on');
+  }
+  function requiredFilled() {
+    return ['trade', 'website_situation', 'jobs_goal', 'name', 'phone'].every(function (id) { return val(id); });
+  }
+  function refreshPill() { movePill(requiredFilled() ? 1 : 0); }
+  form.addEventListener('input', refreshPill);
+  form.addEventListener('change', refreshPill);
+  window.addEventListener('resize', refreshPill);
+  refreshPill();
 
   function val(id) {
     var el = document.getElementById(id);
@@ -272,9 +366,16 @@
     if (message) errorDetail.textContent = message;
     errorMsg.classList.add('show');
     successMsg.classList.remove('show');
+    skeleton.classList.remove('show');
     btn.disabled = false;
-    btn.textContent = 'Send my answers';
-    errorMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    btn.classList.remove('is-progress', 'is-done');
+    btn.classList.add('is-error');
+    btn.removeAttribute('aria-busy');
+    btnLabel.textContent = 'Send my answers';
+    formStatus.textContent = 'That did not go through — see below.';
+    refreshPill();
+    errorMsg.scrollIntoView({ behavior: scrollBehavior, block: 'center' });
+    errorMsg.focus({ preventScroll: true });
   }
 
   form.addEventListener('submit', function (e) {
@@ -304,7 +405,12 @@
     }
 
     btn.disabled = true;
-    btn.textContent = 'Sending…';
+    btn.classList.remove('is-error', 'is-done');
+    btn.classList.add('is-progress');
+    btn.setAttribute('aria-busy', 'true');
+    btnLabel.textContent = 'Sending…';
+    formStatus.textContent = 'Sending your answers…';
+    skeleton.classList.add('show');
 
     fetch('https://api.web3forms.com/submit', {
       method: 'POST',
@@ -316,10 +422,17 @@
       })
       .then(function (data) {
         if (data && data.success) {
+          skeleton.classList.remove('show');
           successMsg.classList.add('show');
           btn.disabled = false;
-          btn.textContent = 'Sent ✓';
-          successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          btn.classList.remove('is-progress');
+          btn.classList.add('is-done');
+          btn.removeAttribute('aria-busy');
+          btnLabel.textContent = 'Sent ✓';
+          formStatus.textContent = 'Sent — now pick your call time.';
+          movePill(2);
+          successMsg.scrollIntoView({ behavior: scrollBehavior, block: 'center' });
+          successMsg.focus({ preventScroll: true });
           // Auto-redirect to the calendar after a short pause; the button stays either way.
           setTimeout(function () { window.location.href = CAL_URL; }, 1500);
         } else {
